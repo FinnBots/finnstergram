@@ -7,7 +7,8 @@
   'use strict';
   var CLIPS = [                                   // [goes live, Gulf time, game sub]
     ['2026-11-24T04:44', 'botword'], ['2026-11-25T19:00', 'sumbot'], ['2026-11-26T19:00', 'globot'], ['2026-11-27T19:00', 'flagbot'], ['2026-12-01T19:00', 'sumbot'],
-    ['2026-12-03T12:13', 'botman']   // BRAND clip (Meet Bot 2969): its first game
+    ['2026-12-03T12:13', 'botman'],  // BRAND clip (Meet Bot 2969): its first game
+    ['2026-12-03T19:00', 'sumbot']
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
