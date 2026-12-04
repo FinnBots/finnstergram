@@ -117,5 +117,13 @@
     <description>Program Bot 2969 to light every lamp Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/loopbot.jpg" type="image/jpeg" length="21934"/>
   </item>
+  <item>
+    <title>SORTBOT — free sort puzzle</title>
+    <link>https://finnstergram.com/games/sortbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/sortbot/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Sort the parts: one kind in each tray Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/sortbot.jpg" type="image/jpeg" length="20505"/>
+  </item>
 </channel>
 </rss>
