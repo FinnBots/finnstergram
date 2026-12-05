@@ -177,6 +177,9 @@ html:not(.js) .theme-switch { display: none; }          /* it needs the script; 
   background: var(--amber); color: #2a2230; border-radius: 6px; padding: 2px 7px; margin-right: 4px; vertical-align: 1px; }
 .today-open { color: var(--ink); text-decoration: none; }
 .today-open b { text-transform: uppercase; }
+.today-install { margin: 0; color: var(--muted); }
+.today-install-btn { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; cursor: pointer; }
+.today-install span { display: block; margin-top: 4px; }
 .today-open:hover b { text-decoration: underline; }
 .section-head-more { margin-top: var(--s7); margin-bottom: var(--s5); align-items: center; }
 

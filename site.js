@@ -495,6 +495,25 @@
     $('[data-today-name]', today).textContent = g.name;
     $('[data-today-desc]', today).textContent = g.desc;
   }).catch(function () { /* starter #1 stays */ });
+  /* ADD TO HOME SCREEN (5 Dec 2026, review item DR-O3 "a way to come back"; nothing about the visitor is read or kept):
+     on a PHONE that is not already running the icon, the homepage offers the FinnBots icon (manifest.webmanifest), which
+     opens /play/ = today's game, tagged site-home. Android: the browser's own install prompt. iPhone has none, so the
+     button says where Apple keeps it. Laptops never see it. */
+  (function () {
+    var box = $('[data-install]'); if (!box) return;
+    var btn = $('[data-install-btn]', box), how = $('[data-install-how]', box), ask = null;
+    var mm = function (q) { try { return matchMedia(q).matches; } catch (e) { return false; } };
+    if (mm('(display-mode: standalone)') || mm('(display-mode: minimal-ui)') || navigator.standalone) return;
+    if (!mm('(pointer: coarse)')) return;
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ask = e; box.hidden = false; });
+    if (ios) box.hidden = false;
+    btn.addEventListener('click', function () {
+      if (ask) { ask.prompt(); ask.userChoice.then(function () { ask = null; box.hidden = true; }, function () {}); return; }
+      how.textContent = ios ? 'Tap the Share button, then \u201cAdd to Home Screen\u201d.' : 'Open your browser\u2019s menu, then \u201cAdd to Home screen\u201d.';
+      how.hidden = false;
+    });
+  })();
   if (gotd) gamesList.then(function (list) {
     if (!list.length) return;
     /* today's game first, then every other game in list order — and it ROTATES (Founder 2026-10-17: "the hero game
