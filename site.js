@@ -495,6 +495,33 @@
     $('[data-today-name]', today).textContent = g.name;
     $('[data-today-desc]', today).textContent = g.desc;
   }).catch(function () { /* starter #1 stays */ });
+  /* TODAY'S FIVE (5 Dec 2026, the daily-puzzles page): tick each daily puzzle once it is OPENED today. Kept in this
+     site's own localStorage under the UTC day (the day every daily changes); nothing leaves the device. No streak and
+     nothing lost for a missed day (children rule). Old days are cleared. */
+  (function () {
+    var set = $('[data-daily-set]'); if (!set) return;
+    var day = new Date().toISOString().slice(0, 10), key = 'fb-daily-' + day, done = [];
+    try { done = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { done = []; }
+    try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (/^fb-daily-/.test(k) && k !== key) localStorage.removeItem(k); } } catch (e) {}
+    var rows = $$('[data-daily]', set), count = $('[data-daily-count]', set);
+    var paint = function () {
+      var n = 0;
+      rows.forEach(function (li) { var on = done.indexOf(li.getAttribute('data-daily')) >= 0; if (on) n++; li.classList.toggle('is-done', on); $('.daily-done', li).hidden = !on; });
+      if (!count) return;
+      count.hidden = n === 0;
+      count.textContent = n >= rows.length ? 'All ' + rows.length + ' opened today. The Small Boss says: same time tomorrow?'
+                                           : 'You have opened ' + n + ' of today\u2019s ' + rows.length + '.';
+    };
+    rows.forEach(function (li) {
+      var a = $('a', li); if (!a) return;
+      a.addEventListener('click', function () {
+        var id = li.getAttribute('data-daily');
+        if (done.indexOf(id) < 0) { done.push(id); try { localStorage.setItem(key, JSON.stringify(done)); } catch (e) {} }
+        paint();
+      });
+    });
+    paint();
+  })();
   /* ADD TO HOME SCREEN (5 Dec 2026, review item DR-O3 "a way to come back"; nothing about the visitor is read or kept):
      on a PHONE that is not already running the icon, the homepage offers the FinnBots icon (manifest.webmanifest), which
      opens /play/ = today's game, tagged site-home. Android: the browser's own install prompt. iPhone has none, so the
