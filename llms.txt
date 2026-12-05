@@ -1,0 +1,62 @@
+# FinnBots
+
+> Free robot games that play in a web browser on a phone, tablet or laptop: no download, no sign-up, no ads. Daily word, number, logic and geography puzzles plus classic-style arcade games, starring Bot 2969. Today's puzzle is the same for everyone. Made by a dad and his daughter.
+
+## Find a game by what you want
+
+- [Free word games](https://finnstergram.com/free-word-games/): Spell, guess, unscramble and search for words against the Bots. Free daily word games for adults, seniors and kids that play in your browser on a phone, tablet or laptop — no download, no sign-up, no ads, and a new puzzle every day.
+- [Free puzzle games](https://finnstergram.com/free-puzzle-games/): Logic, number, picture and strategy puzzles that play free in your browser on a phone, tablet or laptop. No download, no sign-up, no ads — and a new puzzle every day.
+- [Free classic arcade games](https://finnstergram.com/free-arcade-games/): Retro arcade action in your browser: maze chases, shooters, platformers, racers and diggers, played free on a phone, tablet or laptop with no download, no sign-up and no ads.
+- [Free coding game for kids](https://finnstergram.com/free-coding-game-for-kids/): Write a short program to move Bot 2969 and light every lamp: forward, turn, light, then repeat moves in a function. Real coding ideas, no typing, free in your browser with no sign-up.
+- [Free geography games](https://finnstergram.com/free-geography-games/): Learn the world by playing: name the flag, and travel country to country across real borders. Free daily geography games for kids and adults, in your browser on a phone, tablet or laptop — no download, no sign-up, no ads.
+- [Free maths and number puzzle games](https://finnstergram.com/free-maths-games/): Number puzzles and maths games that play free in your browser: make the target number, fill the number grid, read the minefield. No download, no sign-up, no ads.
+- [Free logic puzzles](https://finnstergram.com/free-logic-puzzles/): Logic puzzles that play free in your browser: connect the pairs, fill the picture grid (a nonogram), clear the minefield, crack the code. No download, no sign-up, no ads.
+- [Free daily puzzle games](https://finnstergram.com/daily-puzzle-games/): A new word, number, flag and logic puzzle every day, the same for everyone. Free in your browser on a phone, tablet or laptop — no download, no sign-up, no ads.
+- [Flag quiz](https://finnstergram.com/flag-quiz/): Guess the country from its flag before all the plates come off, then cross the world one border at a time. A free flag quiz and geography game in your browser — no download, no sign-up, no ads.
+- [Free online brain games for adults](https://finnstergram.com/brain-games-for-adults/): Free brain games for grown-ups: word, number and logic puzzles you play online in your browser, without downloading anything. No sign-up, no ads, and a new board every day that is the same for everyone, on a phone, tablet or laptop.
+- [Free games with no download](https://finnstergram.com/free-games-no-download/): Arcade, puzzle and word games that start in seconds in your browser — the easiest games to play on a mobile browser, a tablet or a laptop. Nothing to install, no account, no ads.
+
+## Every game
+
+- [SORTBOT](https://finnstergram.com/games/sortbot/): a free sort puzzle. Sort the parts: one kind in each tray Play: https://sortbot.finnstergram.com/
+- [LOOPBOT](https://finnstergram.com/games/loopbot/): a free coding puzzle. Program Bot 2969 to light every lamp Play: https://loopbot.finnstergram.com/
+- [FLAGBOT](https://finnstergram.com/games/flagbot/): a free flag quiz. Name the flag hidden behind the plates Play: https://flagbot.finnstergram.com/
+- [GLOBOT](https://finnstergram.com/games/globot/): a free geography puzzle. Cross the world one border at a time Play: https://globot.finnstergram.com/
+- [CODEBOT](https://finnstergram.com/games/codebot/): a free code-breaking puzzle. Guess the Bot's secret colour code. Play: https://codebot.finnstergram.com/
+- [LINKBOT](https://finnstergram.com/games/linkbot/): a free connect-the-pairs puzzle. Join the matching plugs. Fill every square. Play: https://linkbot.finnstergram.com/
+- [JAMBOT](https://finnstergram.com/games/jambot/): a free sliding-block puzzle. Slide the buses. Drive Bot 2969 out. Play: https://jambot.finnstergram.com/
+- [SUMBOT](https://finnstergram.com/games/sumbot/): a free maths puzzle. Use the numbers to make the big number. Play: https://sumbot.finnstergram.com/
+- [MINEBOT](https://finnstergram.com/games/minebot/): a free minefield logic puzzle. Use the numbers to find the safe squares. Play: https://minebot.finnstergram.com/
+- [PIXBOT](https://finnstergram.com/games/pixbot/): a free nonogram picture logic puzzle. Fill the grid to find a hidden Bot. Play: https://pixbot.finnstergram.com/
+- [CONNECTBOT](https://finnstergram.com/games/connectbot/): a free four-in-a-row game. Get four in a row before the Bot. Play: https://connectbot.finnstergram.com/
+- [SUDOBOT](https://finnstergram.com/games/sudobot/): a free number-grid puzzle. Put 1 to 9 in every row and box. Play: https://sudobot.finnstergram.com/
+- [BOTWORD](https://finnstergram.com/games/botword/): a free five-letter word game. Guess the secret word in six tries. Play: https://botword.finnstergram.com/
+- [SCRAMBOT](https://finnstergram.com/games/scrambot/): a free word scramble game. Make words from the six letters. Play: https://scrambot.finnstergram.com/
+- [FLIPBOT](https://finnstergram.com/games/flipbot/): a free disc-flipping strategy game. Trap the Bot's discs to flip them your colour. Play: https://flipbot.finnstergram.com/
+- [SHAKEBOT](https://finnstergram.com/games/shakebot/): a free word search game. Find more words than the Bot. Play: https://shakebot.finnstergram.com/
+- [Words with Bots](https://finnstergram.com/games/words-with-bots/): a free crossword word game. Make words on the board. Beat the Bot. Play: https://wordswithbots.finnstergram.com/
+- [BotFord](https://finnstergram.com/games/botford/): a free cave-digging game. Dig, grab the beads, reach the bay. Play: https://dig.finnstergram.com/
+- [BOTRUN](https://finnstergram.com/games/botrun/): a free racing game. Race to each checkpoint before time runs out. Play: https://run.finnstergram.com/
+- [HOVERBOT](https://finnstergram.com/games/hoverbot/): a free cave-rescue game. Fly down the mine and rescue a Bot. Play: https://hoverbot.finnstergram.com/
+- [BOTBURNER](https://finnstergram.com/games/botburner/): a free jet shooter. Fly the jet and shoot down enemy planes. Play: https://botburner.finnstergram.com/
+- [Mrs Bot](https://finnstergram.com/games/mrs-bot/): a free tunnel-digging game. Dig for cherries. Drop apples on creeps. Play: https://mrsbot.finnstergram.com/
+- [BubbleBot](https://finnstergram.com/games/bubblebot/): a free bubble platform game. Trap enemies in bubbles, then pop them. Play: https://bubblebot.finnstergram.com/
+- [RIVETBOT](https://finnstergram.com/games/rivetbot/): a free platform game. Climb the rig and collect every rivet. Play: https://rivetbot.finnstergram.com/
+- [BOTBERT](https://finnstergram.com/games/botbert/): a free cube-hopping puzzle game. Hop on every cube to change its colour. Play: https://botbert.finnstergram.com/
+- [BURROBOT](https://finnstergram.com/games/burrobot/): a free digging game. Tunnel underground, pump-pop the bots and drop boulders. Play: https://burrobot.finnstergram.com/
+- [DRUM PUSH](https://finnstergram.com/games/drum-push/): a free box-pushing puzzle. Push every drum onto a plate. Play: https://push.finnstergram.com/
+- [TERRABOT](https://finnstergram.com/games/terrabot/): a free falling-blocks puzzle. Fit the falling parts. Clear full rows. Play: https://stack.finnstergram.com/
+- [BOTMAN](https://finnstergram.com/games/botman/): a free maze chase game. Eat every bead. Dodge the hunters. Play: https://botman.finnstergram.com/
+- [HOPBOT](https://finnstergram.com/games/hopbot/): a free road-crossing game. Hop Bot 2969 home across the road and river. Play: https://hop.finnstergram.com/
+- [WINGBOT](https://finnstergram.com/games/wingbot/): a free space shooter. Shoot the diving swarm. Dodge the beam. Play: https://wing.finnstergram.com/
+- [Sparkpede](https://finnstergram.com/games/sparkpede/): a free bug-blaster shooter. Zap the Sparkpede before it reaches you. Play: https://spark.finnstergram.com/
+- [Bot Jumper](https://finnstergram.com/games/bot-jumper/): a free jumping game. Jump up and stay above the lava. Play: https://jump.finnstergram.com/
+- [Bot Smash](https://finnstergram.com/games/bot-smash/): a free brick-breaker game. Bounce the ball and smash every brick. Play: https://smash.finnstergram.com/
+- [Mr Bot](https://finnstergram.com/games/mr-bot/): a free stacking platform game. Fetch the parts and build the Bot. Play: https://mrbot.finnstergram.com/
+- [Bot Merge](https://finnstergram.com/games/bot-merge/): a free merge puzzle. Drag matching Bots together to grow them. Play: https://merge.finnstergram.com/
+- [Flappy Bot](https://finnstergram.com/games/flappy-bot/): a free tap-to-fly game. Flap through the gaps. Fly far! Play: https://flap.finnstergram.com/
+
+## About
+
+- [For parents](https://finnstergram.com/parents/): what a child played, and how to play together; no ads, no chat, no sign-up.
+- [Privacy](https://finnstergram.com/privacy/) · [Terms of play](https://finnstergram.com/terms/)
