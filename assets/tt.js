@@ -9,7 +9,10 @@
     ['2026-11-24T04:44', 'botword'], ['2026-11-25T19:00', 'sumbot'], ['2026-11-26T19:00', 'globot'], ['2026-11-27T19:00', 'flagbot'], ['2026-12-01T19:00', 'sumbot'],
     ['2026-12-03T12:13', 'botman'],  // BRAND clip (Meet Bot 2969): its first game
     ['2026-12-03T19:00', 'sumbot'],
-    ['2026-12-06T19:00', 'sortbot']  // SORTBOT clip, Founder's upload 6 Dec 19:00
+    ['2026-12-06T19:00', 'sortbot'],  // SORTBOT clip (scheduled 20:30 on TikTok 6 Dec)
+    ['2026-12-07T19:00', 'botword'],
+    ['2026-12-08T19:00', 'hop'],      // BRAND clip (the arcade montage): its first game
+    ['2026-12-10T19:00', 'botman']    // BRAND clip (Meet Glitch): the BOTMAN maze
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
