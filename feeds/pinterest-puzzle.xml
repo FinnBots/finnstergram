@@ -125,5 +125,13 @@
     <description>Sort the parts: one kind in each tray Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/sortbot.jpg" type="image/jpeg" length="20733"/>
   </item>
+  <item>
+    <title>TONBOT — free trivia game</title>
+    <link>https://finnstergram.com/games/tonbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/tonbot/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Name answers that add up to exactly 100 Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/tonbot.jpg" type="image/jpeg" length="35736"/>
+  </item>
 </channel>
 </rss>

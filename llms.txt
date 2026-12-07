@@ -6,6 +6,7 @@
 
 - BOTWORD, a free daily five-letter word game in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Find the hidden five-letter word in six guesses. Amber means right letter, right place; blue means it's in the word somewhere else. Ten words a run — fewer guesses score more. Play: https://botword.finnstergram.com/
 - GROUPBOT, a free daily word groups puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Sixteen words hide four groups of four. Tap four that go together, then SUBMIT; four mistakes and the run ends. One new board a day, the same for everyone, and the trickiest group is often wordplay. Play: https://groupbot.finnstergram.com/
+- TONBOT, a free daily trivia game in the browser (phone, tablet or laptop; no download, no sign-up, no ads). One category a day, and every answer is worth a number in it. Type answers as darts to land on exactly 100 in three; go over and it is a bust, or STAND to keep your total. A new category every day, the same for everyone. Play: https://tonbot.finnstergram.com/
 - SUMBOT, a free daily maths puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). SUMBOT deals some numbers and a target. Combine them with + − × ÷ to hit the target before the clock runs out. Each number is used once; answers are always whole numbers. Play: https://sumbot.finnstergram.com/
 - GLOBOT, a free daily geography puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Cross the world one border at a time. Play: https://globot.finnstergram.com/
 - FLAGBOT, a free daily flag quiz in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Name the flag hidden behind the plates. Play: https://flagbot.finnstergram.com/
@@ -27,6 +28,7 @@
 
 ## Every game
 
+- [TONBOT](https://finnstergram.com/games/tonbot/): a free trivia game. Name answers that add up to exactly 100 Play: https://tonbot.finnstergram.com/
 - [GROUPBOT](https://finnstergram.com/games/groupbot/): a free word groups puzzle. Find the four hidden groups of words Play: https://groupbot.finnstergram.com/
 - [SORTBOT](https://finnstergram.com/games/sortbot/): a free sort puzzle. Sort the parts: one kind in each tray Play: https://sortbot.finnstergram.com/
 - [LOOPBOT](https://finnstergram.com/games/loopbot/): a free coding puzzle. Program Bot 2969 to light every lamp Play: https://loopbot.finnstergram.com/
