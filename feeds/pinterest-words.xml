@@ -37,5 +37,13 @@
     <description>Make words on the board. Beat the Bot. Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/wordswithbots.jpg" type="image/jpeg" length="35659"/>
   </item>
+  <item>
+    <title>GROUPBOT — free word groups puzzle</title>
+    <link>https://finnstergram.com/games/groupbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/groupbot/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Find the four hidden groups of words Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/groupbot.jpg" type="image/jpeg" length="30861"/>
+  </item>
 </channel>
 </rss>
