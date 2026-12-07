@@ -2,6 +2,14 @@
 
 > Free robot games that play in a web browser on a phone, tablet or laptop: no download, no sign-up, no ads. Daily word, number, logic and geography puzzles plus classic-style arcade games, starring Bot 2969. Today's puzzle is the same for everyone. Made by a dad and his daughter.
 
+## Daily puzzles: a new board every day at midnight UTC, the same for everyone
+
+- BOTWORD, a free daily five-letter word game in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Find the hidden five-letter word in six guesses. Amber means right letter, right place; blue means it's in the word somewhere else. Ten words a run — fewer guesses score more. Play: https://botword.finnstergram.com/
+- SUMBOT, a free daily maths puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). SUMBOT deals some numbers and a target. Combine them with + − × ÷ to hit the target before the clock runs out. Each number is used once; answers are always whole numbers. Play: https://sumbot.finnstergram.com/
+- GLOBOT, a free daily geography puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Cross the world one border at a time. Play: https://globot.finnstergram.com/
+- FLAGBOT, a free daily flag quiz in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Name the flag hidden behind the plates. Play: https://flagbot.finnstergram.com/
+- SORTBOT, a free daily sort puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Tap a tray to lift its top part, then tap where it goes: an empty tray or the same part. Sort every tray to one kind. Five boards a day, each with a par: the fewest moves it can be done in. Play: https://sortbot.finnstergram.com/
+
 ## Find a game by what you want
 
 - [Free word games](https://finnstergram.com/free-word-games/): Spell, guess, unscramble and search for words against the Bots. Free daily word games for adults, seniors and kids that play in your browser on a phone, tablet or laptop — no download, no sign-up, no ads, and a new puzzle every day.
