@@ -543,7 +543,9 @@
   })();
   /* DAILY REMINDER (8 Dec 2026, factory/REMINDER-BRIEF.md): shown only where this browser can take a push (assets/remind.js).
      The button is the ONLY way in (never a prompt on load); pressed again it stops the reminder. Nothing personal is sent. */
-  (function () {
+  /* site.js is the FIRST deferred script on every page, so assets/remind.js has not run yet here: wait for
+     DOMContentLoaded (after every deferred script) before looking for FBRemind (8 Dec: the button never showed). */
+  var remindInit = function () {
     var box = $('[data-remind]'); if (!box || !window.FBRemind || !FBRemind.supported()) return;
     var btn = $('[data-remind-btn]', box), note = $('[data-remind-note]', box), busy = false;
     var paint = function (on) { btn.textContent = on ? '\u{1F515} Stop the daily reminder' : '\u{1F514} Remind me each day';
@@ -556,7 +558,8 @@
         .catch(function (e) { note.textContent = /not allowed/.test(String(e)) ? 'Notifications are off for this site in your browser settings.' : 'That did not work just now. Try again later.'; })
         .then(function () { busy = false; });
     });
-  })();
+  };
+  if (window.FBRemind || document.readyState === 'complete') remindInit(); else document.addEventListener('DOMContentLoaded', remindInit);
   if (gotd) gamesList.then(function (list) {
     if (!list.length) return;
     /* today's game first, then every other game in list order — and it ROTATES (Founder 2026-10-17: "the hero game
