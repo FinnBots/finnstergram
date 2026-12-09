@@ -28,6 +28,7 @@
 
 ## Every game
 
+- [RAREBOT](https://finnstergram.com/games/rarebot/): a free game. Daily trivia: seven prompts, 25 seconds each, and the rarer your right answer, the more it scores. The same seven for everyone, every day. Play: https://rarebot.finnstergram.com/
 - [TONBOT](https://finnstergram.com/games/tonbot/): a free trivia game. Name answers that add up to exactly 100 Play: https://tonbot.finnstergram.com/
 - [GROUPBOT](https://finnstergram.com/games/groupbot/): a free word groups puzzle. Find the four hidden groups of words Play: https://groupbot.finnstergram.com/
 - [SORTBOT](https://finnstergram.com/games/sortbot/): a free sort puzzle. Sort the parts: one kind in each tray Play: https://sortbot.finnstergram.com/
