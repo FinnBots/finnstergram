@@ -19,7 +19,9 @@
     if (!g) throw new Error('no game today');
     return g;
   });
-  var go = function () { game.then(function (g) { location.replace(g.url.replace(/\/?$/, '/') + '?from=site-home'); }).catch(function () { say('Pick a game below.'); }); };
+  /* a reminder being put back (remind.js) gets up to 2.5 s before this page leaves; everyone else goes at once */
+  var settled = Promise.race([(window.FBRemind && FBRemind.ready) || Promise.resolve(), new Promise(function (r) { setTimeout(r, 2500); })]);
+  var go = function () { Promise.all([game, settled]).then(function (x) { var g = x[0]; location.replace(g.url.replace(/\/?$/, '/') + '?from=site-home'); }).catch(function () { say('Pick a game below.'); }); };
   if (!app || asked() || !window.FBRemind || !FBRemind.supported()) { go(); return; }
   FBRemind.isOn().then(function (on) {
     if (on) { mark(); go(); return; }

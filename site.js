@@ -7,11 +7,13 @@
   var d = document, root = d.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- no service worker, ever -------------------------------------------------- */
+  /* ---- no service worker, except the daily reminder -------------------------------------------------- */
   /* The old GoDaddy site left a service worker that served its own pages for every visit. /sw.js now removes
-     itself; this is the belt to that brace for a page that does load: unregister anything still registered. */
+     itself; this is the belt to that brace for a page that does load: unregister anything still registered.
+     EXCEPT the daily reminder's own worker (scope /play/, assets/remind.js): until 10 Dec 2026 this deleted it too, so the first
+     page opened after signing up silently killed the reminder (Founder: "No reminder"). Gate: factory/check-remind.js. */
   if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) navigator.serviceWorker.getRegistrations().then(function (rs) {
-    rs.forEach(function (r) { r.unregister(); });
+    rs.forEach(function (r) { if (!/\/play\/$/.test(r.scope)) r.unregister(); });
   }).catch(function () {});
 
   /* ---- never show an old page ---------------------------------------------------- */
