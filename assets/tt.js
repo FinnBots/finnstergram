@@ -13,11 +13,12 @@
     ['2026-12-07T19:00', 'botword'],
     ['2026-12-08T19:00', 'hop'],      // BRAND clip (the arcade montage): its first game
     ['2026-12-10T19:00', 'botman'],   // BRAND clip (Meet Glitch): the BOTMAN maze
-    ['2026-12-11T19:00', 'pong']      // Bot Pong is back
+    ['2026-12-11T19:00', 'pong.finnstergram.com']   // Bot Pong is back (its address, never the bare word)
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
   for (var i = 0; i < CLIPS.length; i++) if (CLIPS[i][0] <= today) pick = CLIPS[i][1];
+  pick = pick.replace(/\.finnstergram\.com$/, '');
   var url = 'https://' + pick + '.finnstergram.com/?from=tt-' + pick;
   try { location.replace(url); } catch (e) { var s = document.getElementById('tt-state'); if (s) s.textContent = 'Pick a game below.'; }
 })();
