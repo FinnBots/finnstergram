@@ -48,6 +48,7 @@
 - [FLIPBOT](https://finnstergram.com/games/flipbot/): a free disc-flipping strategy game. Trap the Bot's discs to flip them your colour. Play: https://flipbot.finnstergram.com/
 - [SHAKEBOT](https://finnstergram.com/games/shakebot/): a free word search game. Find more words than the Bot. Play: https://shakebot.finnstergram.com/
 - [Words with Bots](https://finnstergram.com/games/words-with-bots/): a free crossword word game. Make words on the board. Beat the Bot. Play: https://wordswithbots.finnstergram.com/
+- [Bot Pong](https://finnstergram.com/games/bot-pong/): a free paddle game. A paddle duel against Cam — first to 11 wins. Play: https://pong.finnstergram.com/
 - [BotFord](https://finnstergram.com/games/botford/): a free cave-digging game. Dig, grab the beads, reach the bay. Play: https://dig.finnstergram.com/
 - [BOTRUN](https://finnstergram.com/games/botrun/): a free racing game. Race to each checkpoint before time runs out. Play: https://run.finnstergram.com/
 - [HOVERBOT](https://finnstergram.com/games/hoverbot/): a free cave-rescue game. Fly down the mine and rescue a Bot. Play: https://hoverbot.finnstergram.com/
@@ -68,6 +69,7 @@
 - [Mr Bot](https://finnstergram.com/games/mr-bot/): a free stacking platform game. Fetch the parts and build the Bot. Play: https://mrbot.finnstergram.com/
 - [Bot Merge](https://finnstergram.com/games/bot-merge/): a free merge puzzle. Drag matching Bots together to grow them. Play: https://merge.finnstergram.com/
 - [Flappy Bot](https://finnstergram.com/games/flappy-bot/): a free tap-to-fly game. Flap through the gaps. Fly far! Play: https://flap.finnstergram.com/
+- [Pipeline](https://finnstergram.com/games/pipeline/): a free pipe puzzle. Steer the Bot to each can. Every one makes your pipe longer. Play: https://pipe.finnstergram.com/
 
 ## About
 
