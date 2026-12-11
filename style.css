@@ -742,3 +742,6 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .book-door img { width: 100%; height: auto; display: block; background: #fff; border: var(--px) solid var(--edge); }
 .book-door-go { display: flex; flex-wrap: wrap; gap: var(--s4); margin-top: var(--s4); }
 @media (max-width: 620px) { .book-door { grid-template-columns: 1fr; } .book-door img { max-width: 180px; } }
+
+/* five tabs (Books, 2026-12-11) on the smallest phones */
+@media (max-width: 350px) { .nav a { padding-left: 4px !important; padding-right: 4px !important; font-size: 14px; } .nav ul { gap: 2px; } }
