@@ -736,3 +736,9 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .pack-fig { margin: 0; }
 .pack-fig img { width: 100%; height: auto; display: block; background: #fff; border: var(--px) solid var(--edge); }
 .pack-fig figcaption { margin-top: var(--s2); font-weight: 700; }
+
+/* the doors to the robot activity book (apply-book-links.js) */
+.book-door { display: grid; grid-template-columns: 200px 1fr; gap: clamp(20px, 4vw, 44px); align-items: center; padding: clamp(20px, 4vw, 36px); }
+.book-door img { width: 100%; height: auto; display: block; background: #fff; border: var(--px) solid var(--edge); }
+.book-door-go { display: flex; flex-wrap: wrap; gap: var(--s4); margin-top: var(--s4); }
+@media (max-width: 620px) { .book-door { grid-template-columns: 1fr; } .book-door img { max-width: 180px; } }
