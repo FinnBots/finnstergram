@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n72gdsGKa0QBoIvi13S0zQgbnvWVIcdYR+g1CYTrsPI=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://arweave.net https://*.arweave.net; font-src 'self'; connect-src 'self' https://finnbots-rpc.finnstergram.com https://finnbots.github.io https://finnbots-remind.finnstergram.com https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="fb-build" content="7aa03fe591e7">
+<meta name="fb-build" content="d7d2ed0789e3">
 <title>Holder Dashboard — FinnBots</title>
 <meta name="description" content="Connect your wallet to see your $OIL balance, your FinnBots and what they earn each day. Read-only: nothing is ever signed.">
 <link rel="canonical" href="https://finnstergram.com/holders/">
@@ -65,6 +65,22 @@
     </div>
   </header>
 
+<!-- fb:prize -->
+  <section class="section" aria-labelledby="prize-title" data-prize hidden>
+    <div class="wrap">
+      <div class="panel nobot">
+        <div>
+          <h2 class="section-title" id="prize-title">This week: <span data-prize-oil></span> $OIL for the best free run</h2>
+          <p>Hold a FinnBot and you get one free ranked run a day on <b data-prize-game></b>. The best free run from <span data-prize-dates></span> wins, and the prize is sent to the winner's wallet with the payout on <span data-prize-paid></span>.</p>
+          <p>Entry costs no $OIL, and a paid run cannot win it. Phantom asks you to approve twice, once to start and once to post your score. Solana takes a tiny network fee in SOL. Days run on UTC.</p>
+          <p><a class="more" data-prize-board href="/games/">See the leaderboard (Holders tab) →</a></p>
+        </div>
+        <a class="btn btn-amber" data-prize-go href="/games/">Take your free run</a>
+      </div>
+    </div>
+  </section>
+  <script src="/assets/holder-prize.js" defer></script>
+<!-- /fb:prize -->
   <section class="section" aria-label="Your wallet">
     <div class="wrap">
       <div class="panel wallet-bar">
