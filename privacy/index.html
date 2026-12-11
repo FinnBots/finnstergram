@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n72gdsGKa0QBoIvi13S0zQgbnvWVIcdYR+g1CYTrsPI=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://arweave.net https://*.arweave.net; font-src 'self'; connect-src 'self' https://finnbots-rpc.finnstergram.com https://finnbots.github.io https://finnbots-remind.finnstergram.com https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="fb-build" content="964091a3672f">
+<meta name="fb-build" content="8dfc40fe2539">
 <title>Privacy — FinnBots</title>
 <meta name="description" content="What FinnBots counts, what stays on your device, and what happens when a grown-up uses a crypto wallet.">
 <link rel="canonical" href="https://finnstergram.com/privacy/">
@@ -56,7 +56,7 @@
   <header class="page-head">
     <div class="wrap">
       <h1>Privacy</h1>
-      <p class="section-sub">Last updated 8 December 2026.</p>
+      <p class="section-sub">Last updated 11 December 2026.</p>
     </div>
   </header>
 
@@ -105,6 +105,7 @@
       <div class="panel" data-reveal>
         <h2 id="wallet-h">Crypto wallets (grown-ups only)</h2>
         <p>Anything done with a wallet (payments, scores, rewards) is recorded on the <strong>public Solana blockchain</strong>. Anyone can see it, and nobody, including us, can delete it. Leaderboards show a shortened address (<code>Ab12…9xYz</code>) or a robot name the owner picked. We never ask for a seed phrase or private key. Wallet requests go through our server on Cloudflare to Helius, a Solana provider.</p>
+        <p>If you use the <a href="/holders/book/">robot activity book</a> page, our book server checks your wallet address for a payment. It keeps the public address of each wallet that bought the book, so the book can always be opened again. To stop misuse it also counts requests per network for the day, under a scrambled code instead of the IP address. The next day's first count clears it.</p>
       </div>
     </div>
   </section>
