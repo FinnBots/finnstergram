@@ -730,3 +730,9 @@ details.faq { border-top: 1px solid var(--line); padding: 12px 0; }
 details.faq:last-child { border-bottom: 1px solid var(--line); }
 details.faq summary { cursor: pointer; font-weight: 700; color: var(--heading); }
 details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
+
+/* the printable robot pages (make-pack-pages.py) */
+.pack-grid { display: grid; gap: var(--s5); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-top: var(--s5); }
+.pack-fig { margin: 0; }
+.pack-fig img { width: 100%; height: auto; display: block; background: #fff; border: var(--px) solid var(--edge); }
+.pack-fig figcaption { margin-top: var(--s2); font-weight: 700; }
