@@ -710,6 +710,7 @@ a.chip { text-decoration: none; color: inherit; }
 
 /* ---- Continue playing -------------------------------------------------------------- */
 .recent { padding-bottom: var(--s6); }
+.hero + .section.recent { padding-top: var(--s3); }   /* 15 Dec: the hero already ends in padding; a full section gap on top read as a hole */
 .section.recent + .section:not(.band) { padding-top: var(--s6); border-top: var(--px) solid var(--line); }
 .recent .shelf-title { font-size: clamp(26px, 3vw, 32px); margin-bottom: var(--s3); }
 .recent-row { display: grid; gap: var(--s3); grid-template-columns: repeat(4, minmax(0, 1fr)); }
