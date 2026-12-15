@@ -520,7 +520,7 @@ a.chip { text-decoration: none; color: inherit; }
 .shelf-head p { margin: 0; color: var(--muted); }
 .games-sec { padding-top: var(--s5); }
 .play-now { padding-top: var(--s2); }
-.games-grid-home { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.games-grid-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }   /* six to a shelf = two even rows (15 Dec: four across left a row of two) */
 @media (max-width: 960px) { .games-grid-home { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ---- home (design pass: one job per section) ---------------------------------- */
