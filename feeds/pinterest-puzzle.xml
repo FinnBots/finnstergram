@@ -141,5 +141,13 @@
     <description>Name the rarest right answer you can Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/rarebot.jpg" type="image/jpeg" length="26679"/>
   </item>
+  <item>
+    <title>Finndots — free dots and squares game</title>
+    <link>https://finnstergram.com/games/finndots/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/finndots/</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Close a square, it's yours, go again Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/finndots.jpg" type="image/jpeg" length="26838"/>
+  </item>
 </channel>
 </rss>

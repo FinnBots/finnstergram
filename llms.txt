@@ -30,6 +30,7 @@
 
 ## Every game
 
+- [Finndots](https://finnstergram.com/games/finndots/): a free dots and squares game. Close a square, it's yours, go again Play: https://finndots.finnstergram.com/
 - [RAREBOT](https://finnstergram.com/games/rarebot/): a free trivia game. Name the rarest right answer you can Play: https://rarebot.finnstergram.com/
 - [TONBOT](https://finnstergram.com/games/tonbot/): a free trivia game. Name answers that add up to exactly 100 Play: https://tonbot.finnstergram.com/
 - [GROUPBOT](https://finnstergram.com/games/groupbot/): a free word groups puzzle. Find the four hidden groups of words Play: https://groupbot.finnstergram.com/
