@@ -24,8 +24,9 @@
     ['2026-12-20T19:00', 'sortbot'], ['2026-12-20T22:00', 'botman'], ['2026-12-21T19:00', 'botword'], ['2026-12-21T22:00', 'run'],
     ['2026-12-22T19:00', '/parents/colouring/'],  // BRAND clip: the free robot pages, so it opens the pages, not a game
     ['2026-12-22T22:00', 'bubblebot'],
-    ['2026-12-23T19:00', 'finndots'], ['2026-12-23T22:00', 'botburner'], ['2026-12-24T19:00', 'rarebot'],
-    ['2026-12-25T19:00', 'hop']        // BRAND clip (Christmas arcade): its first game
+    ['2026-12-23T19:00', 'finndots'], ['2026-12-23T22:00', 'botburner'], ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T22:00', 'hop'],
+    ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
+    ['2026-12-25T22:00', 'jump']
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
