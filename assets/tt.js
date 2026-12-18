@@ -17,12 +17,18 @@
     ['2026-12-11T19:00', 'pong.finnstergram.com'],  // Bot Pong is back (its address, never the bare word)
     ['2026-12-12T19:00', 'botword'],
     ['2026-12-16T12:00', 'finndots'],  // Finndots launch clip (posted at once 16 Dec, Founder: "Release tik tok straight away")
-    ['2026-12-18T19:00', 'finndots']  // Finndots 2 PLAYERS Christmas clip
+    ['2026-12-18T19:00', 'finndots'],  // Finndots 2 PLAYERS Christmas clip
+    ['2026-12-19T19:00', 'mrsbot'],    // BRAND clip (Meet Gremlin): the MRS BOT scene
+    ['2026-12-20T19:00', 'sortbot'], ['2026-12-21T19:00', 'botword'],
+    ['2026-12-22T19:00', '/parents/colouring/'],  // BRAND clip: the free robot pages, so it opens the pages, not a game
+    ['2026-12-23T19:00', 'finndots'], ['2026-12-24T19:00', 'rarebot'],
+    ['2026-12-25T19:00', 'hop']        // BRAND clip (Christmas arcade): its first game
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
   for (var i = 0; i < CLIPS.length; i++) if (CLIPS[i][0] <= today) pick = CLIPS[i][1];
   pick = pick.replace(/\.finnstergram\.com$/, '');
-  var url = 'https://' + pick + '.finnstergram.com/?from=' + ({ ig: 'site-ig', yt: 'site-yt' }[location.pathname.split('/')[1]] || 'tt-' + pick);
+  var page = pick.charAt(0) === '/';              // a page of this site instead of a game; site.js carries the tag into the games
+  var url = (page ? pick : 'https://' + pick + '.finnstergram.com/') + '?from=' + ({ ig: 'site-ig', yt: 'site-yt' }[location.pathname.split('/')[1]] || 'tt-' + (page ? 'pages' : pick));
   try { location.replace(url); } catch (e) { var s = document.getElementById('tt-state'); if (s) s.textContent = 'Pick a game below.'; }
 })();
