@@ -1,7 +1,8 @@
 /* finnstergram.com/tt — the address our TikTok clips give (Founder 2026-11-24: "Yes to all"). TikTok's in-app browser
    sends no referrer and people TYPE the address, so without this every TikTok visit counted as "direct". This page
    sends the visitor straight into the game from the latest clip, tagged ?from=tt-<game> so the play counter can say
-   which clip brought them. CLIPS = the TikTok schedule (Gulf times); add a row when a clip is scheduled. Nothing about
+   which clip brought them. /ig and /yt (18 Dec 2026, Founder: "we cannot have a gap In how we track") use this same file
+   and are counted as site-ig and site-yt. CLIPS = the TikTok schedule (Gulf times); add a row when a clip is scheduled. Nothing about
    the visitor is read or stored. The list on the page is the fallback if this does not run. */
 (function () {
   'use strict';
@@ -22,6 +23,6 @@
   var pick = CLIPS[0][1];
   for (var i = 0; i < CLIPS.length; i++) if (CLIPS[i][0] <= today) pick = CLIPS[i][1];
   pick = pick.replace(/\.finnstergram\.com$/, '');
-  var url = 'https://' + pick + '.finnstergram.com/?from=tt-' + pick;
+  var url = 'https://' + pick + '.finnstergram.com/?from=' + ({ ig: 'site-ig', yt: 'site-yt' }[location.pathname.split('/')[1]] || 'tt-' + pick);
   try { location.replace(url); } catch (e) { var s = document.getElementById('tt-state'); if (s) s.textContent = 'Pick a game below.'; }
 })();
