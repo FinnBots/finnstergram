@@ -665,10 +665,30 @@
    page: a visitor who then tapped a game arrived there untagged, so the game's play counter credited "the site" and a launch
    (Show HN, Reddit, TikTok) was invisible in the numbers. Now the tag a visitor arrived with is kept for this visit
    (sessionStorage) and added to every link into a game (*.finnstergram.com) that has no tag of its own. Only known channel
-   tags pass (the counter's own list); anything else is ignored. */
+   tags pass (the counter's own list); anything else is ignored.
+   18 Dec 2026 (Founder: "we cannot have a gap In how we track"): a visitor with NO tag used to become plain "site" in the game,
+   so Google, an assistant or a listing that links our homepage was lost (59 of 94 visits that week). Now the first page of a
+   visit also reads the referring site's NAME (never its path): site-search, site-chatgpt, tt, rd, site-<name>, or site-direct. */
 (function () {
+  function origin() {
+    var r = String(document.referrer || ''), h = (/^(?:https?|android-app):\/\/([^\/:?#]+)/i.exec(r) || [])[1];
+    if (!h) return 'site-direct';
+    h = h.toLowerCase().replace(/^www\./, '');
+    if (h === location.hostname || /(^|\.)finnstergram\.com$/.test(h)) return '';
+    var app = /^com\.(google|reddit|zhiliaoapp|instagram|twitter|discord)\b/.exec(h);
+    if (app) return { google: 'site-search', reddit: 'rd', zhiliaoapp: 'tt', instagram: 'site-ig', twitter: 'x', discord: 'discord' }[app[1]];
+    var KNOWN = [[/^(t\.co|x\.com|(m\.|mobile\.)?twitter\.com)$/, 'x'], [/(^|\.)discord(app)?\.(com|gg)$/, 'discord'], [/(^|\.)bsky\.app$/, 'bsky'],
+      [/^(t\.me|(web\.)?telegram\.(org|me))$/, 'tg'], [/(^|\.)itch\.io$/, 'itch'], [/(^|\.)tiktok\.com$/, 'tt'], [/(^|\.)reddit\.com$/, 'rd'],
+      [/(^|\.)instagram\.com$/, 'site-ig'], [/(^|\.)(youtube\.com|youtu\.be)$/, 'site-yt'], [/^news\.ycombinator\.com$/, 'hn'],
+      [/^gemini\.google\.com$/, 'site-gemini'], [/^mail\./, 'email'],
+      [/(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com|yahoo\.[a-z.]+|ecosia\.org|search\.brave\.com|yandex\.[a-z.]+|baidu\.com)$/, 'site-search']];
+    for (var i = 0; i < KNOWN.length; i++) if (KNOWN[i][0].test(h)) return KNOWN[i][1];
+    var p = h.split('.'), k = (p.length > 2 && /^(co|com|org|net|ac|gov|edu)$/.test(p[p.length - 2]) && p[p.length - 1].length === 2) ? 3 : 2;
+    var n = (p[p.length - k] || '').replace(/[^a-z0-9]/g, '').slice(0, 10);
+    return n.length > 1 ? 'site-' + n : 'site-other';
+  }
   var OK = /^(x|discord|site|parents|holders|email|qr|bsky|tg|itch|masto|tt|rd|hn|share)(-[a-z0-9]{2,10})?$/, tag = '';
-  try { var q = new URLSearchParams(location.search).get('from'); if (q && OK.test(q)) sessionStorage.setItem('fb-from', q); tag = sessionStorage.getItem('fb-from') || ''; } catch (e) {}
+  try { var q = new URLSearchParams(location.search).get('from'); if (!(q && OK.test(q)) && !sessionStorage.getItem('fb-from')) q = origin(); if (q && OK.test(q)) sessionStorage.setItem('fb-from', q); tag = sessionStorage.getItem('fb-from') || ''; } catch (e) {}
   if (!tag || !OK.test(tag)) return;
   var into = function (a) {
     try {
