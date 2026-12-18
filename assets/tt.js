@@ -15,7 +15,8 @@
     ['2026-12-10T19:00', 'botman'],   // BRAND clip (Meet Glitch): the BOTMAN maze
     ['2026-12-11T19:00', 'pong.finnstergram.com'],  // Bot Pong is back (its address, never the bare word)
     ['2026-12-12T19:00', 'botword'],
-    ['2026-12-16T12:00', 'finndots']  // Finndots launch clip (posted at once 16 Dec, Founder: "Release tik tok straight away")
+    ['2026-12-16T12:00', 'finndots'],  // Finndots launch clip (posted at once 16 Dec, Founder: "Release tik tok straight away")
+    ['2026-12-18T19:00', 'finndots']  // Finndots 2 PLAYERS Christmas clip
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
