@@ -746,3 +746,10 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 
 /* five tabs (Books, 2026-12-11) on the smallest phones */
 @media (max-width: 350px) { .nav a { padding-left: 4px !important; padding-right: 4px !important; font-size: 14px; } .nav ul { gap: 2px; } }
+
+/* pages in other languages (18 Dec 2026) */
+.lang-nav { margin: 0 0 var(--s4); font-size: 15px; }
+.lang-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.lang-grid { margin-top: var(--s4); }
+.lang-grid .game-desc { display: block; -webkit-line-clamp: none; overflow: visible; white-space: normal; }
+.lang-grid .game-desc, main:lang(ja) .lede { word-break: auto-phrase; line-break: strict; }
