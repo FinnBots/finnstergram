@@ -21,6 +21,7 @@
     ['2026-12-19T01:00', 'wing'],      // five arcade clips (Founder 19 Dec: "get the arcade games Out"): a second slot, 22:00 Gulf
     ['2026-12-19T19:00', 'mrsbot'],    // BRAND clip (Meet Gremlin): the MRS BOT scene
     ['2026-12-19T22:00', 'wing'],
+    ['2026-12-20T13:00', 'golfbot'],   // GOLFBOT launch clip, midday (19:00 and 22:00 were taken)
     ['2026-12-20T19:00', 'sortbot'], ['2026-12-20T22:00', 'botman'], ['2026-12-21T19:00', 'botword'], ['2026-12-21T22:00', 'run'],
     ['2026-12-22T19:00', '/parents/colouring/'],  // BRAND clip: the free robot pages, so it opens the pages, not a game
     ['2026-12-22T22:00', 'bubblebot'],
