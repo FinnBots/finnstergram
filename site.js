@@ -506,15 +506,33 @@
     try { done = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { done = []; }
     try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (/^fb-daily-/.test(k) && k !== key) localStorage.removeItem(k); } } catch (e) {}
     var rows = $$('[data-daily]', set), count = $('[data-daily-count]', set);
+    /* TODAY'S THREE (20 Dec 2026): one game from each group, by UTC day. Every game changes every day. */
+    var box = $('[data-daily-three]'), three = [], threeCount = box && $('[data-three-count]', box);
+    if (box) {
+      var D = Math.floor(Date.now() / 864e5);
+      box.getAttribute('data-daily-three').split('|').forEach(function (g, i) {
+        var ids = g.split(','), id = ids[(D + (i ? Math.floor(D / (2 * i + 1)) : 0)) % ids.length];
+        var from = rows.filter(function (li) { return li.getAttribute('data-daily') === id; })[0]; if (!from) return;
+        var li = from.cloneNode(true), a = $('a', li); a.href = a.href.replace('site-daily', 'site-three');
+        $('.daily-list', box).appendChild(li); three.push(li);
+      });
+      box.hidden = three.length !== 3;
+    }
     var paint = function () {
       var n = 0;
       rows.forEach(function (li) { var on = done.indexOf(li.getAttribute('data-daily')) >= 0; if (on) n++; li.classList.toggle('is-done', on); $('.daily-done', li).hidden = !on; });
+      var t = 0;
+      three.forEach(function (li) { var on = done.indexOf(li.getAttribute('data-daily')) >= 0; if (on) t++; li.classList.toggle('is-done', on); $('.daily-done', li).hidden = !on; });
+      if (threeCount) {
+        threeCount.hidden = t === 0;
+        threeCount.textContent = t >= 3 ? 'All three opened. The Small Boss is checking your working.' : t + ' of 3 opened. ' + (t === 2 ? 'One to go.' : 'Two to go.');
+      }
       if (!count) return;
       count.hidden = n === 0;
       count.textContent = n >= rows.length ? 'All ' + rows.length + ' opened today. The Small Boss says: same time tomorrow?'
                                            : 'You have opened ' + n + ' of today\u2019s ' + rows.length + '.';
     };
-    rows.forEach(function (li) {
+    rows.concat(three).forEach(function (li) {
       var a = $('a', li); if (!a) return;
       a.addEventListener('click', function () {
         var id = li.getAttribute('data-daily');
