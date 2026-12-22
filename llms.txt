@@ -13,6 +13,9 @@
 - FLAGBOT, a free daily flag quiz in the browser (phone, tablet or laptop; no download, no sign-up, no ads). A country's flag hides behind metal plates. Name it from four choices, or open a plate for another look. The fewer plates you open, the more it scores. Ten flags a run, three lives. Play: https://flagbot.finnstergram.com/
 - SORTBOT, a free daily sort puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Tap a tray to lift its top part, then tap where it goes: an empty tray or the same part. Sort every tray to one kind. Five boards a day, each with a par: the fewest moves it can be done in. Play: https://sortbot.finnstergram.com/
 - GOLFBOT, a free daily mini golf game in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Drag back and let go: pull further to hit harder. Every red gate takes one step each time you putt, and the dotted outline shows where it goes next. Water sends the ball back. Eight putts a hole, three new holes every day. Play: https://golfbot.finnstergram.com/
+- WHENBOT, a free daily history puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Bot 2969 has dropped the dates. Six cards, six things that really happened: put the oldest at the top and the newest at the bottom, then CHECK. Every card in its right place locks and shows its year. Three rounds a day, and the last one is sneaky. Play: https://whenbot.finnstergram.com/
+- SCRAMBOT, a free daily word scramble game in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Make as many words as you can from six scrambled letters before the clock runs out. Find a word that uses all six to reach the next round. Play: https://scrambot.finnstergram.com/
+- SUDOBOT, a free daily number-grid puzzle in the browser (phone, tablet or laptop; no download, no sign-up, no ads). Fill every empty square so each row, column and 3×3 box holds 1 to 9 once. Five grids, each harder than the last; three mistakes end the run. Play: https://sudobot.finnstergram.com/
 
 ## Find a game by what you want
 
@@ -23,9 +26,10 @@
 - [Free geography games](https://finnstergram.com/free-geography-games/): Learn the world by playing: name the flag, and travel country to country across real borders. Free daily geography games for kids and adults, in your browser on a phone, tablet or laptop — no download, no sign-up, no ads.
 - [Free maths and number puzzle games](https://finnstergram.com/free-maths-games/): Number puzzles and maths games that play free in your browser: make the target number, fill the number grid, read the minefield. No download, no sign-up, no ads.
 - [Free logic puzzles](https://finnstergram.com/free-logic-puzzles/): Logic puzzles that play free in your browser: connect the pairs, fill the picture grid (a nonogram), clear the minefield, crack the code. No download, no sign-up, no ads.
-- [Free daily puzzle games](https://finnstergram.com/daily-puzzle-games/): A new word, number, trivia, flag, logic and mini golf puzzle every day. Free in your browser on a phone, tablet or laptop — no download, no sign-up, no ads.
+- [Free daily puzzle games](https://finnstergram.com/daily-puzzle-games/): A new word, number, trivia, history, flag, logic and mini golf puzzle every day. Free in your browser on a phone, tablet or laptop — no download, no sign-up, no ads.
 - [Free mini golf game online](https://finnstergram.com/free-mini-golf-game/): Daily mini golf in your browser: three new holes a day, easy, medium and hard. Drag back, let go, and nothing else moves until you putt. Free on a phone, tablet or laptop, with no download, no sign-up and no ads.
 - [Daily trivia games](https://finnstergram.com/daily-trivia-games/): A new trivia quiz every day. Name the rarest answer, hit exactly 100, spot the flag or cross the map: free online in your browser, with no download, no sign-up and no ads.
+- [Daily history timeline game](https://finnstergram.com/daily-history-game/): Six things that really happened, and Bot 2969 has dropped the dates. Put them in order, oldest first. Three new rounds every day, free online in your browser, with no download, no sign-up and no ads.
 - [Flag quiz](https://finnstergram.com/flag-quiz/): Guess the country from its flag before all the plates come off, then cross the world one border at a time. A free flag quiz and geography game in your browser — no download, no sign-up, no ads.
 - [2 player games on one phone](https://finnstergram.com/two-player-games/): A free game for two people on the same phone, tablet or laptop, plus quick puzzles to race a friend or solve together. No download, no sign-up, no ads.
 - [Free online games for adults](https://finnstergram.com/brain-games-for-adults/): Free online games for grown-ups: daily brain puzzles, word and trivia games, and quick arcade games, all in your browser. No download, no sign-up, no ads, on a phone, tablet or laptop.
@@ -33,6 +37,7 @@
 
 ## Every game
 
+- [WHENBOT](https://finnstergram.com/games/whenbot/): a free history puzzle. Put six things in order, oldest first Play: https://whenbot.finnstergram.com/
 - [GOLFBOT](https://finnstergram.com/games/golfbot/): a free mini golf game. Three holes a day in the fewest putts Play: https://golfbot.finnstergram.com/
 - [Finndots](https://finnstergram.com/games/finndots/): a free dots and squares game. Close a square, it's yours, go again Play: https://finndots.finnstergram.com/
 - [RAREBOT](https://finnstergram.com/games/rarebot/): a free trivia game. Name the rarest right answer you can Play: https://rarebot.finnstergram.com/

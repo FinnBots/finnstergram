@@ -157,5 +157,13 @@
     <description>Three holes a day in the fewest putts Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/golfbot.jpg" type="image/jpeg" length="18848"/>
   </item>
+  <item>
+    <title>WHENBOT — free history puzzle</title>
+    <link>https://finnstergram.com/games/whenbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/whenbot/</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Put six things in order, oldest first Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/whenbot.jpg" type="image/jpeg" length="37702"/>
+  </item>
 </channel>
 </rss>
