@@ -788,3 +788,23 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
   .hero .badge { font-size: 13px; padding: 3px 8px; }
 }
 .today-remind { margin: var(--s3) 0 0; font-size: 16px; line-height: 1.5; max-width: 44ch; }
+
+/* /christmas-games/: the family scoreboard (cup.js) */
+.cup-add { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; margin: var(--s5) 0; }
+.cup-add label { flex-basis: 100%; font-weight: 700; }
+.cup-add input { flex: 1 1 180px; max-width: 320px; min-height: 48px; padding: 0 14px; font: inherit; font-size: 17px; border: 2px solid var(--heading); border-radius: 10px; background: #fff; color: #2a2230; }
+.cup-board { padding: var(--s3); overflow-x: auto; }
+.cup-board table { width: 100%; border-collapse: collapse; }
+.cup-cap { position: absolute; left: -9999px; }
+.cup-board th, .cup-board td { padding: 6px 4px; text-align: center; border-bottom: 1px solid rgba(127,127,127,.35); }
+.cup-board th:first-child { text-align: left; overflow-wrap: anywhere; min-width: 92px; }
+.cup-board td:last-child { font: 30px/1 var(--font-display); }
+.cup-board td button { min-width: 44px; min-height: 44px; font: 28px/1 var(--font-display); border: 2px solid currentColor; border-radius: 10px; background: transparent; color: inherit; cursor: pointer; }
+.cup-x { min-width: 44px; min-height: 44px; border: 0; background: none; color: inherit; font-size: 20px; cursor: pointer; opacity: .65; }
+@media (max-width: 480px) { .cup-board { padding: var(--s2); } .cup-board th, .cup-board td { padding: 6px 1px; } .cup-board th:first-child { min-width: 0; font-size: 15px; } .cup-board td:last-child { min-width: 26px; } .cup-board thead th:last-child { font-size: 13px; } }
+.cup-do { display: flex; flex-wrap: wrap; gap: var(--s3); } .cup-do .btn { margin: 0; } .cup-do .btn[hidden] { display: none; }
+.cup-say { font-weight: 700; margin: var(--s4) 0; }
+.xmas-door { display: flex; flex-wrap: wrap; gap: var(--s4); align-items: center; justify-content: space-between; padding: var(--s5); }
+.xmas-door b { font: 30px/1 var(--font-display); color: var(--heading); display: block; }
+@media print { .cup-print body > *:not(main), .cup-print main > *:not([aria-labelledby="cup-h"]), .cup-print .cup-add, .cup-print .cup-say, .cup-print .cup-x, .cup-print .btn, .cup-print .section-sub { display: none !important; }
+  .cup-print .cup-cap { position: static; font-size: 30px; } .cup-print .cup-board th, .cup-print .cup-board td { border: 1px solid #000; height: 58px; } }
