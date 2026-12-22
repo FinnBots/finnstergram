@@ -1,10 +1,11 @@
 {
   "name": "FinnBots",
   "short_name": "FinnBots",
-  "description": "Free robot games starring Bot 2969. One tap opens today's game.",
-  "start_url": "/play/",
+  "description": "Free robot games starring Bot 2969. Today's game, every other game, and the Bots.",
+  "id": "/play/",
+  "start_url": "/?from=site-home",
   "scope": "/",
-  "display": "minimal-ui",
+  "display": "standalone",
   "background_color": "#8aa9f5",
   "theme_color": "#5f4c57",
   "icons": [

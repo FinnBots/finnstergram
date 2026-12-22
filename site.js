@@ -544,7 +544,7 @@
   })();
   /* ADD TO HOME SCREEN (5 Dec 2026, review item DR-O3 "a way to come back"; nothing about the visitor is read or kept):
      on a PHONE that is not already running the icon, the homepage offers the FinnBots icon (manifest.webmanifest), which
-     opens /play/ = today's game, tagged site-home. Android: the browser's own install prompt. iPhone has none, so the
+     opens this home page, tagged site-home (until 22 Dec 2026 it opened today's game: "it feels buggy", Founder). Android: the browser's own install prompt. iPhone has none, so the
      button says where Apple keeps it. Laptops never see it. */
   (function () {
     var box = $('[data-install]'); if (!box) return;
