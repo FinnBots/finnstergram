@@ -16,6 +16,18 @@
  "share_kit": "https://finnstergram.com/share/",
  "games": [
   {
+   "name": "BETWEENBOT",
+   "kind": "secret word puzzle",
+   "shelf": "words",
+   "daily_puzzle": true,
+   "summary": "Find the word hiding between two others",
+   "how_to_play": "Bot 2969 has lost a word somewhere in the dictionary. You get the word before it and the word after it. Every guess moves one of them closer and tells you how far there is to go. Three words a day, and the last one only says hot or cold.",
+   "added": "2026-12-22",
+   "page_url": "https://finnstergram.com/games/betweenbot/",
+   "play_url": "https://betweenbot.finnstergram.com/?from=site-ai",
+   "image": "https://finnstergram.com/assets/games/betweenbot.jpg"
+  },
+  {
    "name": "WHENBOT",
    "kind": "history puzzle",
    "shelf": "puzzle",
