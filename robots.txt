@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# AI assistants and agents are welcome: https://finnstergram.com/llms.txt and https://finnstergram.com/games.json
 Sitemap: https://finnstergram.com/sitemap.xml
