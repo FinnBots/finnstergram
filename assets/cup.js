@@ -28,7 +28,7 @@
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var n = box.value.trim(); if (!n || P.length > 7) return; P.push({ n: n, s: [0, 0, 0, 0] }); box.value = ''; draw(); box.focus(); });
   share.addEventListener('click', function () {
-    var t = line + ' Free family games: https://finnstergram.com/christmas-games/';
+    var t = line + ' Free family games: ' + location.origin + '/christmas-games/';
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { navigator.share({ text: t }).catch(function () {}); return; }
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { share.textContent = 'Copied'; setTimeout(function () { share.textContent = 'Share the result'; }, 1800); });
   });
