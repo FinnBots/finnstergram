@@ -407,8 +407,7 @@ html.js .no-js-only { display: none; }
 .site-foot .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--s5) var(--s7); align-items: start; }
 .site-foot small { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.12); padding-top: var(--s4); }
 .foot-brand p { margin: var(--s3) 0 0; opacity: .75; max-width: 34ch; font-size: 15px; }
-.site-foot nav ul { justify-content: flex-end; }
-@media (max-width: 760px) { .site-foot .wrap { grid-template-columns: 1fr; } .site-foot nav ul { justify-content: flex-start; } }
+@media (max-width: 760px) { .site-foot .wrap { grid-template-columns: 1fr; } }
 .site-foot .fb-mark { color: #f4eef2; }
 .site-foot .fb-word i { color: var(--amber); }                 /* the footer is always dark */
 .site-foot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
@@ -754,3 +753,38 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .lang-grid { margin-top: var(--s4); }
 .lang-grid .game-desc { display: block; -webkit-line-clamp: none; overflow: visible; white-space: normal; }
 .lang-grid .game-desc, main:lang(ja) .lede { word-break: auto-phrase; line-break: strict; }
+
+/* ---- 22 Dec 2026, the tidy-up (Founder: "improve anything that is poor design or messy") ---------------------------------
+   One rule each for a fault that repeated across pages; check-tidy.js measures them in real Chrome. */
+.cards + *, .promises + *, .games-grid + *, .grid-2 + *, .lede + .games-grid, #fb-family-report + .parent-tips { margin-top: var(--s5); }
+.games-grid + .section-head-more, .games-grid + .shelf-title, .promises + .section-title, .cards + .section-title { margin-top: var(--s7); }
+.promises + p + .section-title { margin-top: var(--s7); }
+.section-title + .promises, .section-title + .cards, .section-title + .grid-2 { margin-top: var(--s5); }
+.shelf-title + .foot-kinds { margin-top: var(--s4); }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }      /* used since October, never written */
+.link-card:not(:has(img)) { grid-template-columns: minmax(0, 1fr); gap: var(--s2); align-content: start; padding: var(--s5); }
+.foot-kinds { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.foot-kinds > span { color: var(--muted); font-weight: 600; margin-right: var(--s1); }
+.foot-kinds a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s4); border: 2px solid var(--edge); border-radius: 999px;
+  background: var(--card); color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none; }
+.foot-kinds a:hover { background: var(--amber); color: #2b1a00; }
+.lang-nav { display: flex; flex-wrap: wrap; column-gap: var(--s3); margin-top: var(--s4); }
+.games-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 960px) { .games-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#col-title { font-size: clamp(44px, 6.5vw, 72px); }
+.game-quick { min-height: 40px; }
+.site-foot .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); }
+.site-foot nav.foot-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s5); }
+.btn + .btn { margin-left: var(--s2); }
+:is(.cta, .wallet-actions, .book-door-go, .buy, .ex-bar, .spot-nav) > .btn + .btn { margin-left: 0; }
+.foot-col b { display: block; font: 24px/1 var(--font-display); color: var(--amber); margin-bottom: var(--s1); }
+.foot-col ul { display: block; }
+.foot-col a { justify-content: flex-start; }
+@media (max-width: 760px) {
+  .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+  .site-foot nav.foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-quick { min-height: 44px; padding-inline: 14px; }
+  .hero .badge { font-size: 13px; padding: 3px 8px; }
+}
+.today-remind { margin: var(--s3) 0 0; font-size: 16px; line-height: 1.5; max-width: 44ch; }
