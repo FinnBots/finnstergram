@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FinnBots//Daily puzzles//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:finnbots-daily@finnstergram.com
+DTSTAMP:20261222T080000Z
+DTSTART:20261223T090000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:FinnBots daily puzzles
+DESCRIPTION:Today's puzzles: https://finnstergram.com/daily-puzzle-games/
+URL:https://finnstergram.com/daily-puzzle-games/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

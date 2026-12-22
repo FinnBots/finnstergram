@@ -776,7 +776,7 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .site-foot .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); }
 .site-foot nav.foot-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s5); }
 .btn + .btn { margin-left: var(--s2); }
-:is(.cta, .wallet-actions, .book-door-go, .buy, .ex-bar, .spot-nav) > .btn + .btn { margin-left: 0; }
+:is(.promises li, .cta, .wallet-actions, .book-door-go, .buy, .ex-bar, .spot-nav) > .btn + .btn { margin-left: 0; }
 .foot-col b { display: block; font: 24px/1 var(--font-display); color: var(--amber); margin-bottom: var(--s1); }
 .foot-col ul { display: block; }
 .foot-col a { justify-content: flex-start; }

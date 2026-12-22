@@ -18,7 +18,7 @@ function today() {
 self.addEventListener('push', function (e) {
   e.waitUntil(today().then(function (g) {
     return self.registration.showNotification("Today's FinnBots game is ready", {
-      body: g ? g.name + ' — the same game for everyone today.' : 'A new game for today.',
+      body: g ? g.name + ' is waiting, with a brand new board.' : 'A new game for today.',
       icon: '/icon-192.png', badge: '/icon-192.png', tag: 'fb-daily', renotify: false,
       data: { url: g ? g.url.replace(/\/?$/, '/') + '?from=site-remind' : '/play/' }
     });
