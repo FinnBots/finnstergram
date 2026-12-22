@@ -501,10 +501,12 @@
      site's own localStorage under the UTC day (the day every daily changes); nothing leaves the device. No streak and
      nothing lost for a missed day (children rule). Old days are cleared. */
   (function () {
-    var set = $('[data-daily-set]'); if (!set) return;
+    var set = $('[data-daily-set]') || $('[data-daily-pool]'); if (!set) return;
     var day = new Date().toISOString().slice(0, 10), key = 'fb-daily-' + day, done = [];
     try { done = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { done = []; }
     try { for (var i = localStorage.length - 1; i >= 0; i--) { var k = localStorage.key(i); if (/^fb-daily-/.test(k) && k !== key) localStorage.removeItem(k); } } catch (e) {}
+    /* the results the games wrote down today (cookie fb-day, templates/share-result-layer.js); shown here, never sent */
+    var results = function () { try { var m = /(?:^|;\s*)fb-day=([^;]*)/.exec(document.cookie || ''), j = m && JSON.parse(decodeURIComponent(m[1])); return j && j.d === day && j.r || {}; } catch (e) { return {}; } };
     var rows = $$('[data-daily]', set), count = $('[data-daily-count]', set);
     /* TODAY'S THREE (20 Dec 2026): one game from each group, by UTC day. Every game changes every day. */
     var box = $('[data-daily-three]'), three = [], threeCount = box && $('[data-three-count]', box);
@@ -512,7 +514,7 @@
       var D = Math.floor(Date.now() / 864e5);
       box.getAttribute('data-daily-three').split('|').forEach(function (g, i) {
         var ids = g.split(','), id = ids[(D + (i ? Math.floor(D / (2 * i + 1)) : 0)) % ids.length];
-        var from = rows.filter(function (li) { return li.getAttribute('data-daily') === id; })[0]; if (!from) return;
+        var from = rows.filter(function (li) { return li.getAttribute('data-daily') === id; })[0]; if (!from || !from.cloneNode) return;
         var li = from.cloneNode(true), a = $('a', li); a.href = a.href.replace('site-daily', 'site-three');
         $('.daily-list', box).appendChild(li); three.push(li);
       });
@@ -521,12 +523,16 @@
     var paint = function () {
       var n = 0;
       rows.forEach(function (li) { var on = done.indexOf(li.getAttribute('data-daily')) >= 0; if (on) n++; li.classList.toggle('is-done', on); $('.daily-done', li).hidden = !on; });
-      var t = 0;
-      three.forEach(function (li) { var on = done.indexOf(li.getAttribute('data-daily')) >= 0; if (on) t++; li.classList.toggle('is-done', on); $('.daily-done', li).hidden = !on; });
+      var t = 0, R = results(), share = box && $('[data-three-share]', box);
+      three.forEach(function (li) {
+        var id = li.getAttribute('data-daily'), r = typeof R[id] === 'string' ? R[id].slice(0, 60) : '', tag = $('.daily-done', li); if (r) t++;
+        li.classList.toggle('is-done', !!r); tag.hidden = !r && done.indexOf(id) < 0; tag.textContent = r ? '\u2713 ' + r : 'opened, not finished';
+      });
       if (threeCount) {
         threeCount.hidden = t === 0;
-        threeCount.textContent = t >= 3 ? 'All three opened. The Small Boss is checking your working.' : t + ' of 3 opened. ' + (t === 2 ? 'One to go.' : 'Two to go.');
+        threeCount.textContent = t >= 3 ? 'All three done. The Small Boss is checking your working.' : t + ' of 3 done. ' + (t === 2 ? 'One to go.' : 'Two to go.');
       }
+      if (share) share.hidden = t < 3;
       if (!count) return;
       count.hidden = n === 0;
       count.textContent = n >= rows.length ? 'All ' + rows.length + ' opened today. The Small Boss says: same time tomorrow?'
@@ -540,6 +546,18 @@
         paint();
       });
     });
+    var sb = box && $('[data-three-share] button', box);
+    if (sb) {
+      if (!navigator.share) sb.textContent = 'Copy all three';
+      sb.addEventListener('click', function () {
+        var R = results(), url = location.origin + '/daily-puzzle-games/?from=share-three';
+        var text = "FinnBots Today's three \u00b7 " + day + '\n' + three.map(function (li) { var id = li.getAttribute('data-daily'); return id.toUpperCase() + ' \u00b7 ' + R[id]; }).join('\n');
+        var copy = function () { try { navigator.clipboard.writeText(text + '\n' + url).then(function () { sb.textContent = 'Copied. Paste it anywhere.'; }, function () { sb.textContent = 'Could not copy on this device.'; }); } catch (e) { sb.textContent = 'Could not copy on this device.'; } };
+        if (!navigator.share) return copy();
+        try { navigator.share({ title: "FinnBots Today's three", text: text, url: url }).catch(function (er) { if (!er || er.name !== 'AbortError') copy(); }); } catch (e) { copy(); }
+      });
+    }
+    window.addEventListener('pageshow', paint); document.addEventListener('visibilitychange', function () { if (!document.hidden) paint(); });
     paint();
   })();
   /* ADD TO HOME SCREEN (5 Dec 2026, review item DR-O3 "a way to come back"; nothing about the visitor is read or kept):
