@@ -624,7 +624,7 @@
       $('[data-gotd-genre]', gotd).textContent = g.genre;
       if (count) count.textContent = (at + 1) + ' / ' + order.length;
       var img = new Image();
-      if (g.shot) { img.className = 'shot'; img.src = g.shot; img.width = 640; img.height = 480; img.alt = g.name + ' gameplay'; }
+      if (g.shot) { img.className = 'shot'; img.src = g.shot; img.width = 640; img.height = 480; img.alt = g.name + ' game cover'; }
       else { img.className = 'px'; img.src = '/assets/bots/' + g.bot + '.png'; img.width = 512; img.height = 512; img.alt = 'Bot #' + g.bot + ', the star of ' + g.name; }
       var put = function () { art.textContent = ''; art.appendChild(img); };
       if (img.complete) put(); else { img.onload = put; img.onerror = put; }

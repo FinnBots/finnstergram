@@ -665,6 +665,9 @@ a.chip { text-decoration: none; color: inherit; }
 .gp-rules { font-size: 17px; line-height: 1.6; max-width: 62ch; }
 .gp-rules .big { margin-bottom: var(--s4); }
 .gp-full { color: var(--muted); margin: 0; }
+.gp-play { margin: var(--s5, 24px) 0 0; max-width: 420px; }
+.gp-play img { display: block; width: 100%; height: auto; border-radius: 12px; border: var(--px) solid var(--edge); }
+.gp-play figcaption { color: var(--muted); font-size: 15px; margin-top: var(--s2); }
 .gp-full a { color: var(--link); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .gp-full a:hover { text-decoration: underline; }
 .gp-rules p { margin: 0 0 var(--s3); }
