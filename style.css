@@ -829,3 +829,37 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 @media (max-width: 460px) { .robots-row .robot-art { width: 54px; height: 54px; background-size: 108px 54px; animation: none; } }
 @media (max-width: 860px) { .robot[class] { grid-template-columns: 96px 1fr; column-gap: var(--s4); } .robot > * { grid-column: 2; } .robot > .robot-art { grid-column: 1; grid-row: 1 / span 6; width: 96px; height: 96px; background-size: 192px 96px; animation-name: robot-walk-md; } }
 @keyframes robot-walk-md { 50% { background-position: -96px 0; } }
+/* /robot/ (23 Dec 2026): make your own robot */
+.maker { padding-top: var(--s4); }
+.maker-off { padding: var(--s5); }
+.maker-grid { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(16px, 3vw, 36px); align-items: start; }
+.maker-grid[hidden], .maker-out[hidden] { display: none; }
+.maker-show { overflow: hidden; }
+.maker-show canvas { display: block; width: 100%; height: auto; aspect-ratio: 1; image-rendering: pixelated; }
+.maker-tag { margin: 0; padding: 8px 14px; text-align: center; font: 34px/1.1 var(--font-display); color: var(--heading); overflow-wrap: anywhere; }
+.maker-tabs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.maker-tabs button { min-height: 44px; padding: 4px; font: 22px/1 var(--font-display); border: 2px solid var(--edge); border-radius: 10px; background: var(--card); color: var(--ink); cursor: pointer; }
+.maker-tabs button[aria-pressed="true"] { background: var(--amber); color: #2a2230; }
+.maker-parts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: var(--s3) 0 var(--s4); }
+.maker-parts button { padding: 0; overflow: hidden; border: 3px solid var(--edge); border-radius: 12px; background: var(--card); color: var(--ink); cursor: pointer; }
+.maker-parts button[aria-pressed="true"] { outline: 4px solid var(--amber); outline-offset: 0; }
+.maker-parts canvas { display: block; width: 100%; height: auto; aspect-ratio: 1; image-rendering: pixelated; }
+.maker-parts span { display: block; padding: 5px 2px 6px; font-family: var(--font-body, inherit); font-size: 14px; font-weight: 700; line-height: 1.15; }
+.maker-name { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0; }
+.maker-name label { font-weight: 700; }
+.maker-name input { flex: 1 1 180px; min-width: 0; min-height: 48px; padding: 4px 14px; font: 28px/1 var(--font-display); border: 2px solid var(--edge); border-radius: 10px; background: var(--card); color: var(--ink); }
+.maker-do { display: flex; flex-wrap: wrap; gap: var(--s3); margin: var(--s4) 0 0; } .maker-do .btn { margin: 0; }
+.maker-say { font-weight: 700; margin: var(--s3) 0 0; }
+.maker-note { font-size: 15px; margin: var(--s2) 0 0; }
+.maker-out img { display: block; width: 100%; max-width: 320px; height: auto; margin-top: var(--s3); border-radius: 12px; }
+@media (max-width: 760px) {
+  .maker-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+  .page-head:has(+ .maker) { padding: 14px 0 0; } .page-head:has(+ .maker) .eyebrow { display: none; } .page-head:has(+ .maker) h1 { font-size: 36px; margin: 0; } .page-head:has(+ .maker) h1 + p { font-size: 15.5px; line-height: 1.35; margin: 4px 0 0; }
+  .maker { padding-top: 12px; }
+  .maker-show { width: min(50vw, 300px); margin: 0 auto; }
+  .maker-tag { font-size: 26px; padding: 5px 10px; }
+  .maker-tabs { gap: 4px; } .maker-tabs button { font-size: 18px; padding: 2px; }
+  .maker-parts { gap: 7px; margin: 8px 0 14px; } .maker-parts span { font-size: 12px; }
+  .maker-do .btn { flex: 1 1 100%; }
+}
+.maker-door img { width: min(100%, 420px); height: auto; image-rendering: pixelated; border-radius: 12px; }
