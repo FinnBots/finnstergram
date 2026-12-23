@@ -102,7 +102,7 @@
     for (var y = 0; y < N; y++) for (var x = 0; x < N; x++) { g.fillStyle = b.a[y * N + x] || b.bg; g.fillRect(x0 + x * k, y * k, k, k); }
     g.fillStyle = '#2a2230'; g.fillRect(0, h, w, 176); g.fillStyle = '#fff'; g.textBaseline = 'middle';
     var n = name.value.trim() || 'My robot', z = 116; do { g.font = '400 ' + z + 'px "Jersey 15", monospace'; z -= 6; } while (g.measureText(n).width > 540 && z > 40);
-    g.fillText(n, 44, h + 90); g.textAlign = 'right'; g.fillStyle = '#ffd79a'; g.font = '400 46px "Jersey 15", monospace'; g.fillText('Make yours free at', w - 44, h + 62); g.fillStyle = '#fff'; g.fillText('finnstergram.com/robot', w - 44, h + 114);
+    g.fillText(n, 44, h + 90); g.textAlign = 'right'; g.fillStyle = '#ffd79a'; g.font = '400 46px "Jersey 15", monospace'; g.fillText('FinnBots: make yours free', w - 44, h + 62); g.fillStyle = '#fff'; g.fillText('finnstergram.com/robot', w - 44, h + 114);
     return cv;
   }
   function ready(f) { if (document.fonts && document.fonts.load) document.fonts.load('400 46px "Jersey 15"').then(f, f); else f(); }
