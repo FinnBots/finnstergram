@@ -95,5 +95,6 @@
 ## About
 
 - [For parents](https://finnstergram.com/parents/): what a child played, and how to play together; no ads, no chat, no sign-up.
+- [Hide and seek](https://finnstergram.com/comic/): a four-panel comic with Bot 2969 and Glitch, free to share.
 - [Make your own robot](https://finnstergram.com/robot/): a free pixel robot maker. Pick the parts, name it, save the picture.
 - [Privacy](https://finnstergram.com/privacy/) · [Terms of play](https://finnstergram.com/terms/)

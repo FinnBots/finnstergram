@@ -863,3 +863,9 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
   .maker-do .btn { flex: 1 1 100%; }
 }
 .maker-door img { width: min(100%, 420px); height: auto; image-rendering: pixelated; border-radius: 12px; }
+/* the comic strip (/comic/): one panel under another on a phone, two by two when there is room */
+.comic { padding-top: var(--s4); }
+.comic-strip { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 980px; }
+.comic-strip li { margin: 0; } .comic-strip img { display: block; width: 100%; height: auto; border: 4px solid #1b1026; border-radius: 10px; }
+.comic-do { justify-content: center; } .comic .maker-say { text-align: center; min-height: 1.5em; }
+@media (max-width: 640px) { .comic-strip { grid-template-columns: minmax(0, 1fr); gap: 10px; } .comic-do .btn { flex: 1 1 100%; } }
