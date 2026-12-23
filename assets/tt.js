@@ -36,7 +36,10 @@
     ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
     ['2026-12-27T19:00', '/meet-the-robots/'],   // BRAND clip: my jobs so far
     ['2026-12-28T19:00', '/robot/'],             // BRAND clip: build your own robot
-    ['2026-12-30T19:00', '/meet-the-robots/']   // BRAND clip: New Year's resolutions
+    ['2026-12-29T19:00', '/comic/'],             // BRAND clip: hide and seek, the comic
+    ['2026-12-30T19:00', '/meet-the-robots/'],   // BRAND clip: New Year's resolutions
+    ['2026-12-31T19:00', '/new-years-eve-games/'],   // BRAND clip: staying up till midnight
+    ['2027-01-01T12:00', '/meet-the-robots/']    // the Eve is over
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
