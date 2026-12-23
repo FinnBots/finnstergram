@@ -22,13 +22,13 @@
     if (P.length < 2) say.textContent = P.length ? 'One more player and you can start.' : 'Add your players to begin.';
     else if (!total(o[0])) say.textContent = 'Tap a square to give points: 3, 2, 1, then back to none.';
     else if (total(o[0]) === total(o[1])) say.textContent = o[0].n + ' and ' + o[1].n + ' are level.';
-    else { line = o[0].n + ' leads the Robot Cup with ' + total(o[0]) + ' points, ahead of ' + o[1].n + ' with ' + total(o[1]) + '.'; say.textContent = line; }
+    else { line = o[0].n + ' leads ' + (table.getAttribute('data-cup') || 'the Robot Cup') + ' with ' + total(o[0]) + ' points, ahead of ' + o[1].n + ' with ' + total(o[1]) + '.'; say.textContent = line; }
     share.hidden = !line; box.disabled = P.length > 7;
     if (P.length > 7) say.textContent = 'Eight is a full board. ' + say.textContent;
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); var n = box.value.trim(); if (!n || P.length > 7) return; P.push({ n: n, s: [0, 0, 0, 0] }); box.value = ''; draw(); box.focus(); });
   share.addEventListener('click', function () {
-    var t = line + ' Free family games: ' + location.origin + '/christmas-games/';
+    var t = line + ' ' + (table.getAttribute('data-cup-about') || 'Free family games') + ': ' + location.origin + location.pathname;
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { navigator.share({ text: t }).catch(function () {}); return; }
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { share.textContent = 'Copied'; setTimeout(function () { share.textContent = 'Share the result'; }, 1800); });
   });
