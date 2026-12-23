@@ -26,6 +26,7 @@
     ['2026-12-22T12:00', 'betweenbot'],   // BETWEENBOT launch clip, midday (19:00 and 22:00 were taken)
     ['2026-12-22T19:00', '/parents/colouring/'],  // BRAND clip: the free robot pages, so it opens the pages, not a game
     ['2026-12-22T22:00', 'bubblebot'],
+    ['2026-12-23T14:00', 'golfbot'],   // BRAND clip: can you beat Glitch? (posted at once 23 Dec, Founder: "start the Beat Glitch posts and clip now")
     ['2026-12-23T19:00', 'finndots'], ['2026-12-23T22:00', 'botburner'], ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T22:00', 'hop'],
     ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
     ['2026-12-25T22:00', 'jump']
