@@ -34,7 +34,8 @@
     ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
     ['2026-12-25T22:00', 'jump'],
     ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
-    ['2026-12-27T19:00', '/meet-the-robots/']   // BRAND clip: my jobs so far
+    ['2026-12-27T19:00', '/meet-the-robots/'],   // BRAND clip: my jobs so far
+    ['2026-12-30T19:00', '/meet-the-robots/']   // BRAND clip: New Year's resolutions
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
