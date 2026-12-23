@@ -29,9 +29,12 @@
     ['2026-12-23T14:00', 'golfbot'],   // BRAND clip: can you beat Glitch? (posted at once 23 Dec, Founder: "start the Beat Glitch posts and clip now")
     ['2026-12-23T19:00', 'finndots'], ['2026-12-23T22:00', 'botburner'],
     ['2026-12-24T00:05', '/meet-the-robots/'],  // BRAND clip: made by a dad and his daughter (posted at once 23 Dec evening UK)
+    ['2026-12-24T14:00', '/parents/colouring/'],  // BRAND clip: who's hiding here? (10:00 UK)
     ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T22:00', 'hop'],
     ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
-    ['2026-12-25T22:00', 'jump']
+    ['2026-12-25T22:00', 'jump'],
+    ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
+    ['2026-12-27T19:00', '/meet-the-robots/']   // BRAND clip: my jobs so far
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
