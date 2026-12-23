@@ -146,7 +146,7 @@
   /* ---- the parade: a marquee of real Bots ------------------------------------------ */
   var parade = $('[data-parade]');
   if (parade) botIndex().then(function (ix) {
-    var track = $('.parade-track', parade), chosen = [], pool = ix.list.slice();
+    var track = $('.parade-track', parade), chosen = [], pool = ix.list.filter(function (n) { return n > 2000; });   // the retro robots lead: no bottles or coin names on a page children open (brand review, 23 Dec 2026)
     for (var k = 0; k < 18 && pool.length; k++) chosen.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
     [false, true].forEach(function (copy) {          // two copies make the loop seamless; the second is decoration
       chosen.forEach(function (n) {
