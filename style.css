@@ -808,3 +808,21 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .xmas-door b { font: 30px/1 var(--font-display); color: var(--heading); display: block; }
 @media print { .cup-print body > *:not(main), .cup-print main > *:not([aria-labelledby="cup-h"]), .cup-print .cup-add, .cup-print .cup-say, .cup-print .cup-x, .cup-print .btn, .cup-print .section-sub { display: none !important; }
   .cup-print .cup-cap { position: static; font-size: 30px; } .cup-print .cup-board th, .cup-print .cup-board td { border: 1px solid #000; height: 58px; } }
+/* /meet-the-robots/ (23 Dec 2026): the cast, two drawn frames each */
+.robot-art { width: 144px; height: 144px; margin: 0 auto; background-size: 288px 144px; image-rendering: pixelated; animation: robot-walk .7s steps(1) infinite; }
+@keyframes robot-walk { 50% { background-position: -144px 0; } }
+.robot .robot-job { color: var(--heading); font-weight: 700; }
+.robot .btn { justify-self: start; margin-left: 0; }
+.robot-hero { display: grid; grid-template-columns: 260px 1fr; gap: clamp(20px, 4vw, 44px); align-items: center; padding: clamp(20px, 4vw, 36px); }
+.robot-hero img { width: 100%; height: auto; image-rendering: pixelated; border-radius: 16px; }
+.robot-hero p + p { margin-top: var(--s3); }
+@media (max-width: 620px) { .robot-hero { grid-template-columns: 1fr; } .robot-hero img { max-width: 220px; margin: 0 auto; } }
+@media (prefers-reduced-motion: reduce) { .robot-art { animation: none; } }
+.robots-door { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s5); padding: var(--s5); }
+.robots-door > div:nth-child(2) { flex: 1 1 240px; }
+.robots-row { display: flex; gap: var(--s2); }
+.robots-row .robot-art { width: 72px; height: 72px; margin: 0; background-size: 144px 72px; animation-name: robot-walk-sm; }
+@keyframes robot-walk-sm { 50% { background-position: -72px 0; } }
+@media (max-width: 460px) { .robots-row .robot-art { width: 54px; height: 54px; background-size: 108px 54px; animation: none; } }
+@media (max-width: 860px) { .robot[class] { grid-template-columns: 96px 1fr; column-gap: var(--s4); } .robot > * { grid-column: 2; } .robot > .robot-art { grid-column: 1; grid-row: 1 / span 6; width: 96px; height: 96px; background-size: 192px 96px; animation-name: robot-walk-md; } }
+@keyframes robot-walk-md { 50% { background-position: -96px 0; } }
