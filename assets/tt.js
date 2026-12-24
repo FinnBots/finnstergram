@@ -30,7 +30,7 @@
     ['2026-12-23T19:00', 'finndots'], ['2026-12-23T22:00', 'botburner'],
     ['2026-12-24T00:05', '/meet-the-robots/'],  // BRAND clip: made by a dad and his daughter (posted at once 23 Dec evening UK)
     ['2026-12-24T14:00', '/parents/colouring/'],  // BRAND clip: who's hiding here? (10:00 UK)
-    ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T22:00', 'hop'],
+    ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T20:00', '/meet-the-robots/'], ['2026-12-24T22:00', 'hop'],
     ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
     ['2026-12-25T22:00', 'jump'],
     ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
