@@ -34,7 +34,7 @@
 - [Alphabetical word guessing game](https://finnstergram.com/alphabetical-word-game/): A secret word is hiding between two others in the dictionary. Guess your way in from both sides. Three new words every day, free in your browser, with no download, no sign-up and no ads.
 - [Flag quiz](https://finnstergram.com/flag-quiz/): Guess the country from its flag before all the plates come off, then cross the world one border at a time. A free flag quiz and geography game in your browser — no download, no sign-up, no ads.
 - [2 player games on one phone](https://finnstergram.com/two-player-games/): A free game for two people on the same phone, tablet or laptop, plus quick puzzles to race a friend or solve together. No download, no sign-up, no ads.
-- [Free online games for adults](https://finnstergram.com/brain-games-for-adults/): Free online games for grown-ups: daily brain puzzles, word and trivia games, and quick arcade games, all in your browser. No download, no sign-up, no ads, on a phone, tablet or laptop.
+- [Free online games and brain games for adults](https://finnstergram.com/brain-games-for-adults/): Free brain games and quick arcade games for grown-ups, in your browser. No download, no sign-up, no ads. A new round every day, on a phone, tablet or laptop.
 - [Free games with no download](https://finnstergram.com/free-games-no-download/): Arcade, puzzle and word games that start in seconds in your browser — the easiest games to play on a mobile browser, a tablet or a laptop. Nothing to install, no account, no ads.
 
 ## Every game

@@ -730,6 +730,12 @@ a.chip { text-decoration: none; color: inherit; }
 /* Search pages: about text + FAQ (2026-11-24) — the page answers what the searcher typed */
 .gp-about { max-width: 760px; }
 .gp-about > p { color: var(--ink); line-height: 1.65; margin: 0 0 14px; }
+#col-pick { scroll-margin-top: 130px; }
+.gp-top .wrap > p.pick-jump { margin: 12px 0 20px; }
+.pick-table { width: 100%; border-collapse: collapse; color: var(--ink); line-height: 1.4; }
+.pick-table th, .pick-table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid rgba(128, 128, 128, .35); }
+.pick-table td a { display: inline-block; padding: 4px 0; font-weight: 700; color: inherit; text-decoration: underline; }
+@media (max-width: 480px) { .pick-table { font-size: 14px; } .pick-table th, .pick-table td { padding-right: 8px; } }
 details.faq { border-top: 1px solid var(--line); padding: 12px 0; }
 details.faq:last-child { border-bottom: 1px solid var(--line); }
 details.faq summary { cursor: pointer; font-weight: 700; color: var(--heading); }
