@@ -39,7 +39,7 @@
     ['2026-12-29T19:00', '/comic/'],             // BRAND clip: hide and seek, the comic
     ['2026-12-30T19:00', '/meet-the-robots/'],   // BRAND clip: New Year's resolutions
     ['2026-12-31T19:00', '/new-years-eve-games/'],   // BRAND clip: staying up till midnight
-    ['2027-01-01T12:00', '/meet-the-robots/']    // the Eve is over
+    ['2027-01-01T04:00', 'golfbot']    // BRAND clips: Glitch's trophy (1 Jan) and golf lessons (2 Jan); YouTube starts at midnight UK
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
