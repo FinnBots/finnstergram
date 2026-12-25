@@ -33,6 +33,7 @@
     ['2026-12-24T19:00', 'rarebot'], ['2026-12-24T20:00', '/meet-the-robots/'], ['2026-12-24T22:00', 'hop'],
     ['2026-12-25T19:00', 'hop'],       // BRAND clip (Christmas arcade): its first game
     ['2026-12-25T22:00', 'jump'],
+    ['2026-12-25T22:50', 'finndots'],  // BRAND clip: Bot 2969 learns one Korean sentence (posted at once 25 Dec evening UK)
     ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
     ['2026-12-27T19:00', '/meet-the-robots/'],   // BRAND clip: my jobs so far
     ['2026-12-28T19:00', '/robot/'],             // BRAND clip: build your own robot
