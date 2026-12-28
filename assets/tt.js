@@ -37,10 +37,15 @@
     ['2026-12-26T19:00', 'golfbot'],   // BRAND clip: who is Glitch?
     ['2026-12-27T19:00', '/meet-the-robots/'],   // BRAND clip: my jobs so far
     ['2026-12-28T19:00', '/robot/'],             // BRAND clip: build your own robot
-    ['2026-12-29T19:00', '/comic/'],             // BRAND clip: hide and seek, the comic
-    ['2026-12-30T19:00', '/meet-the-robots/'],   // BRAND clip: New Year's resolutions
-    ['2026-12-31T19:00', '/new-years-eve-games/'],   // BRAND clip: staying up till midnight
-    ['2027-01-01T04:00', 'golfbot']    // BRAND clips: Glitch's trophy (1 Jan) and golf lessons (2 Jan); YouTube starts at midnight UK
+    ['2026-12-28T22:00', 'jambot'],              // from here every game gets its own clip, in night mode (Founder 28 Dec: "make videos for any game that are missing"); 19:00 stays the BRAND clip
+    ['2026-12-29T15:00', 'sudobot'], ['2026-12-29T19:00', '/comic/'], ['2026-12-29T22:00', 'minebot'],
+    ['2026-12-30T15:00', 'pixbot'], ['2026-12-30T19:00', '/meet-the-robots/'], ['2026-12-30T22:00', 'stack'],
+    ['2026-12-31T15:00', 'loopbot'], ['2026-12-31T19:00', '/new-years-eve-games/'], ['2026-12-31T22:00', 'mrsbot'],
+    ['2027-01-01T04:00', 'golfbot'], ['2027-01-01T15:00', 'flipbot'], ['2027-01-01T19:00', 'golfbot'], ['2027-01-01T22:00', 'push'],
+    ['2027-01-02T15:00', 'scrambot'], ['2027-01-02T19:00', 'golfbot'], ['2027-01-02T22:00', 'hoverbot'],
+    ['2027-01-03T15:00', 'smash'], ['2027-01-03T19:00', 'codebot'], ['2027-01-03T22:00', 'botbert'],
+    ['2027-01-04T15:00', 'connectbot'], ['2027-01-04T19:00', 'linkbot'], ['2027-01-04T22:00', 'spark'],
+    ['2027-01-05T15:00', 'shakebot'], ['2027-01-05T19:00', 'merge']
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
