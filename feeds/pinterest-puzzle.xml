@@ -165,5 +165,29 @@
     <description>Put six things in order, oldest first Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
     <enclosure url="https://finnstergram.com/assets/games/whenbot.jpg" type="image/jpeg" length="73972"/>
   </item>
+  <item>
+    <title>CHAINBOT — free word chain puzzle</title>
+    <link>https://finnstergram.com/games/chainbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/chainbot/</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Join each word to the next one Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/chainbot.jpg" type="image/jpeg" length="70594"/>
+  </item>
+  <item>
+    <title>LAMPBOT — free light-up logic puzzle</title>
+    <link>https://finnstergram.com/games/lampbot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/lampbot/</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Place the lamps, light every square Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/lampbot.jpg" type="image/jpeg" length="64077"/>
+  </item>
+  <item>
+    <title>WHOBOT — free logic puzzle</title>
+    <link>https://finnstergram.com/games/whobot/</link>
+    <guid isPermaLink="true">https://finnstergram.com/games/whobot/</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Work out who is good and who is a Rogue Free to play in your browser on a phone, tablet or laptop. No download, no sign-up.</description>
+    <enclosure url="https://finnstergram.com/assets/games/whobot.jpg" type="image/jpeg" length="68080"/>
+  </item>
 </channel>
 </rss>

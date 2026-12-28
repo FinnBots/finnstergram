@@ -37,11 +37,15 @@
 - [Free online games and brain games for adults](https://finnstergram.com/brain-games-for-adults/): Free brain games and quick arcade games for grown-ups, in your browser. No download, no sign-up, no ads. A new round every day, on a phone, tablet or laptop.
 - [Free games with no download](https://finnstergram.com/free-games-no-download/): Arcade, puzzle and word games that start in seconds in your browser — the easiest games to play on a mobile browser, a tablet or a laptop. Nothing to install, no account, no ads.
 - [Free robot games online](https://finnstergram.com/robot-games/): Free robot games to play in your browser: mazes, shooters, puzzles, mini golf and a robot you build yourself. They work on a phone, tablet or laptop, with no download, no sign-up and no ads.
+- [Word chain game](https://finnstergram.com/word-chain-game/): Every word joins the one above it: book, worm, hole. Three new word chains every day, free in your browser, with no download, no sign-up and no ads.
+- [Light up puzzle](https://finnstergram.com/light-up-puzzle/): Place the lamps so that every square is lit and no two lamps see each other. Three new rooms every day, free in your browser, with no download, no sign-up and no ads.
+- [Who is good and who is a Rogue?](https://finnstergram.com/whodunnit-logic-puzzle/): Read the clues, work out who is good and who is not. Three new cases every day, free in your browser, with no download, no sign-up and no ads.
 
 ## Every game
 
-- [WHOBOT](https://finnstergram.com/games/whobot/): a free game. Daily logic puzzle: read the clues and work out which Bots are good and which are Rogues. Three new cases every day. Play: https://whobot.finnstergram.com/
-- [LAMPBOT](https://finnstergram.com/games/lampbot/): a free game. Daily light-up puzzle: place the lamps and light every square, with no two lamps seeing each other. Three new rooms every day. Play: https://lampbot.finnstergram.com/
+- [CHAINBOT](https://finnstergram.com/games/chainbot/): a free word chain puzzle. Join each word to the next one Play: https://chainbot.finnstergram.com/
+- [WHOBOT](https://finnstergram.com/games/whobot/): a free logic puzzle. Work out who is good and who is a Rogue Play: https://whobot.finnstergram.com/
+- [LAMPBOT](https://finnstergram.com/games/lampbot/): a free light-up logic puzzle. Place the lamps, light every square Play: https://lampbot.finnstergram.com/
 - [BETWEENBOT](https://finnstergram.com/games/betweenbot/): a free secret word puzzle. Find the word hiding between two others Play: https://betweenbot.finnstergram.com/
 - [WHENBOT](https://finnstergram.com/games/whenbot/): a free history puzzle. Put six things in order, oldest first Play: https://whenbot.finnstergram.com/
 - [GOLFBOT](https://finnstergram.com/games/golfbot/): a free mini golf game. Three holes a day in the fewest putts Play: https://golfbot.finnstergram.com/
