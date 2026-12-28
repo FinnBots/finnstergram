@@ -1,0 +1,26 @@
+{
+ "note": "BOTWORD clip, voiced by Bot 2969 in Kokoro af_heart (Founder 24 Nov: \"Use heart\"). Cleared for public use.",
+ "assets": [
+  {
+   "what": "voice",
+   "source": "Kokoro-82M voice af_heart (hexgrad), robot effect 'medium' by ffmpeg (tools/robot-fx.txt)",
+   "licence": "Apache-2.0",
+   "commercial": true,
+   "checked": "huggingface.co/hexgrad/Kokoro-82M model card licence field, 23 Nov 2026"
+  },
+  {
+   "what": "footage",
+   "source": "BOTWORD deploy build, our own game, a past day (18 Nov) recorded 18 Dec 2026",
+   "licence": "FinnBots own work",
+   "commercial": true,
+   "checked": "our own repos in deploy/"
+  },
+  {
+   "what": "font",
+   "source": "Plus Jakarta Sans (site font)",
+   "licence": "SIL Open Font License 1.1",
+   "commercial": true,
+   "checked": "fonts.google.com/specimen/Plus+Jakarta+Sans/license"
+  }
+ ]
+}
