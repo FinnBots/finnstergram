@@ -885,3 +885,6 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .namer-name { margin: 0; font: clamp(38px, 7vw, 60px)/1 var(--font-display); color: var(--heading); overflow-wrap: anywhere; }
 .namer [role="status"] { min-height: 116px; }
 .namer .maker-say { min-height: 0; }
+
+/* tall scripts need air above the heading (28 Dec 2026) */
+.page-head h1:is(:lang(hi), :lang(ko), :lang(ja), :lang(ar), :lang(zh)) { line-height: 1.35; }
