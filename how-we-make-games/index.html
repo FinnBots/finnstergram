@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- fb:head {"title": "How we make our games: robots, AI and a lot of cheating | FinnBots", "desc": "How FinnBots makes free browser games with AI: a robot that tries every possible putt, a player that only cheats, and puzzles checked twice. The true story of each game.", "path": "how-we-make-games/", "image": "home"} -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n72gdsGKa0QBoIvi13S0zQgbnvWVIcdYR+g1CYTrsPI=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://arweave.net https://*.arweave.net; font-src 'self'; connect-src 'self' https://finnbots-rpc.finnstergram.com https://finnbots.github.io https://finnbots-remind.finnstergram.com https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="fb-build" content="b1ec7e68e722">
+<title>How we make our games: robots, AI and a lot of cheating | FinnBots</title>
+<meta name="description" content="How FinnBots makes free browser games with AI: a robot that tries every possible putt, a player that only cheats, and puzzles checked twice. The true story of each game.">
+<link rel="canonical" href="https://finnstergram.com/how-we-make-games/">
+<meta name="theme-color" content="#5f4c57">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinnBots">
+<meta property="og:title" content="How we make our games: robots, AI and a lot of cheating | FinnBots">
+<meta property="og:description" content="How FinnBots makes free browser games with AI: a robot that tries every possible putt, a player that only cheats, and puzzles checked twice. The true story of each game.">
+<meta property="og:url" content="https://finnstergram.com/how-we-make-games/">
+<meta property="og:image" content="https://finnstergram.com/assets/share/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bot #2969, the FinnBots main character, beside a row of Bots from the collection">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@FinnBots">
+<meta name="twitter:title" content="How we make our games: robots, AI and a lot of cheating | FinnBots">
+<meta name="twitter:description" content="How FinnBots makes free browser games with AI: a robot that tries every possible putt, a player that only cheats, and puzzles checked twice. The true story of each game.">
+<meta name="twitter:image" content="https://finnstergram.com/assets/share/home.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/jersey15-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6562474981">
+<script>document.documentElement.classList.add('js');var m=/(?:^|;\s*)fb-theme=(light|dark)(?:;|$)/.exec(document.cookie||''),t=m&&m[1];if(!t)try{t=localStorage.getItem('fb-theme')}catch(e){}if(t==='light'||t==='dark')document.documentElement.dataset.theme=t</script>
+<script src="/site.js?v=8a7719574b" defer></script>
+<script defer src="/assets/fb-beacon.js?v=8db6cbb0ee" data-token="b11bf18cfe07453484c01ca2d417e772"></script>
+<!-- /fb:head -->
+</head>
+<body>
+<!-- fb:header -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="fb-mark" href="/" aria-label="FinnBots — home"><svg class="fb-bot" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="#2a2350" d="M2 2h12v1H2zM1 3h1v1H1zM14 3h1v1H14zM0 4h1v1H0zM15 4h1v1H15zM0 5h1v1H0zM15 5h1v1H15zM0 6h1v1H0zM15 6h1v1H15zM0 7h1v1H0zM15 7h1v1H15zM0 8h1v1H0zM15 8h1v1H15zM0 9h1v1H0zM15 9h1v1H15zM0 10h1v1H0zM15 10h1v1H15zM0 11h1v1H0zM15 11h1v1H15zM0 12h1v1H0zM15 12h1v1H15zM1 13h1v1H1zM14 13h1v1H14zM2 14h12v1H2z"/><path fill="#ff8fc8" d="M3 0h2v1H3zM11 0h2v1H11zM3 1h2v1H3zM11 1h2v1H11z"/><path fill="#8fd3f5" d="M2 3h12v1H2zM1 4h14v1H1zM1 5h14v1H1zM1 6h14v1H1zM1 7h14v1H1zM1 8h14v1H1zM1 9h14v1H1zM1 10h14v1H1zM1 11h14v1H1zM1 12h14v1H1zM2 13h12v1H2z"/><path fill="#5aa9d6" d="M1 4h3v1H1zM1 5h3v1H1zM1 6h3v1H1zM1 7h3v1H1zM1 8h3v1H1zM1 9h3v1H1zM1 10h3v1H1zM1 11h3v1H1zM1 12h3v1H1z"/><path fill="#fff" d="M3 5h4v1H3zM9 5h4v1H9zM3 6h4v1H3zM9 6h4v1H9zM3 7h4v1H3zM9 7h4v1H9z"/><path fill="#2a2350" d="M4 5h1v1H4zM11 5h1v1H11zM4 6h2v1H4zM10 6h2v1H10z"/><path fill="#fff" d="M4 10h8v1H4zM4 11h8v1H4z"/><path fill="#2a2350" d="M6 10h1v1H6zM8 10h1v1H8zM10 10h1v1H10zM6 11h1v1H6zM8 11h1v1H8zM10 11h1v1H10z"/></svg><span class="fb-word">FINN<i>BOTS</i></span></a>
+<nav class="nav" aria-label="Main"><ul>
+<li><a href="/games/">Games</a></li>
+<li><a href="/showcase/">Bots</a></li>
+<li><a href="/books/">Books</a></li>
+<li><a href="/parents/">Parents</a></li>
+<li><a href="/holders/">Holders</a></li>
+</ul></nav>
+<button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Night mode"><span class="ts-track" aria-hidden="true"><span class="ts-thumb"><svg class="ts-sun" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#e8891c" d="M2 2h3v3H2zM3 0h1v1H3zM3 6h1v1H3zM0 3h1v1H0zM6 3h1v1H6zM1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1zM5 5h1v1H5z"/></svg><svg class="ts-moon" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#3d3f9e" d="M2 0h3v1H2zM1 1h2v1H1zM0 2h2v3H0zM1 5h2v1H1zM2 6h3v1H2zM4 5h2v1H4z"/></svg></span></span></button>
+</div></header>
+<!-- /fb:header -->
+
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>How we make our games</h1>
+      <p>Free browser games made with AI, checked by robots that cheat, and signed off by people who like robots. Here is the true story, game by game.</p>
+    </div>
+  </header>
+
+  <section class="section" aria-label="How a game is made">
+    <div class="wrap">
+      <ol class="timeline">
+        <li class="phase done">
+          <span class="num" aria-hidden="true">1</span>
+          <div class="panel"><h2>Pick a kind of game people already love</h2><p>Word games, mazes, mini golf. We learn how that kind of game works, then build our own with our own art, our own puzzles and our own robots.</p></div>
+        </li>
+        <li class="phase done">
+          <span class="num" aria-hidden="true">2</span>
+          <div class="panel"><h2>Tell the AI what to build</h2><p>FinnBots is a dad and his daughter. The dad decides, and Claude, an AI made by Anthropic, writes the code with him. It does not get tired. It does not get the jokes either, so we check those.</p></div>
+        </li>
+        <li class="phase done">
+          <span class="num" aria-hidden="true">3</span>
+          <div class="panel"><h2>Let a robot play it badly</h2><p>Test players go first: one that presses anything, one that does the most obvious thing, and one that is very good. If the obvious one wins, the game is too easy and goes back.</p></div>
+        </li>
+        <li class="phase done">
+          <span class="num" aria-hidden="true">4</span>
+          <div class="panel"><h2>Break it on purpose</h2><p>We put a mistake into the game and see if our checks catch it. A check that misses is a check we throw away.</p></div>
+        </li>
+        <li class="phase done">
+          <span class="num" aria-hidden="true">5</span>
+          <div class="panel"><h2>Play it on a phone</h2><p>Every game is opened on a phone screen, a tablet and a laptop before it goes live. Somebody always finds one more thing. It is usually the smallest person in the room.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="stories">
+    <div class="wrap">
+      <h2 class="section-title" id="stories">One true thing about each game</h2>
+      <p class="section-sub">Every line here happened. Bot 2969 asked us to leave out the bit about the toaster.</p>
+      <div class="cards">
+        <article class="panel card" id="golfbot">
+          <img src="/assets/games/golfbot.jpg" width="640" height="480" loading="lazy" alt="GOLFBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">mini golf</p>
+            <h3>GOLFBOT</h3>
+            <p>Before a course goes in, a program plays it like a beginner: straight at the hole. On the medium and hard ones, if that is good enough for par, <b>the course is thrown away</b>. The program has never once enjoyed the scenery.</p>
+            <a class="more" href="https://golfbot.finnstergram.com/?from=site-made">Play GOLFBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="whobot">
+          <img src="/assets/games/whobot.jpg" width="640" height="480" loading="lazy" alt="WHOBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily logic puzzle</p>
+            <h3>WHOBOT</h3>
+            <p>A second program reads the clues, then tries the <b>opposite</b> of every answer to see if it could also be true. We ran it on 360 cases and 4,080 steps. You never have to guess.</p>
+            <a class="more" href="https://whobot.finnstergram.com/?from=site-made">Play WHOBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="lampbot">
+          <img src="/assets/games/lampbot.jpg" width="640" height="480" loading="lazy" alt="LAMPBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily light-up puzzle</p>
+            <h3>LAMPBOT</h3>
+            <p>Every room has <b>one answer</b>. We know because a program looked for a second one in 900 rooms and came back empty-handed and slightly cross.</p>
+            <a class="more" href="https://lampbot.finnstergram.com/?from=site-made">Play LAMPBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="chainbot">
+          <img src="/assets/games/chainbot.jpg" width="640" height="480" loading="lazy" alt="CHAINBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily word chain</p>
+            <h3>CHAINBOT</h3>
+            <p>The word pairs were written by hand, then read again for anything we would not want a child to type. A test player who knows every shape and <b>no meanings</b> almost never finishes the hard chain.</p>
+            <a class="more" href="https://chainbot.finnstergram.com/?from=site-made">Play CHAINBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="groupbot">
+          <img src="/assets/games/groupbot.jpg" width="640" height="480" loading="lazy" alt="GROUPBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily word groups</p>
+            <h3>GROUPBOT</h3>
+            <p>Two different methods must agree that a board has only one solution. Then we add <b>at least two red herrings</b>, on purpose. Sorry.</p>
+            <a class="more" href="https://groupbot.finnstergram.com/?from=site-made">Play GROUPBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="rarebot">
+          <img src="/assets/games/rarebot.jpg" width="640" height="480" loading="lazy" alt="RAREBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily trivia</p>
+            <h3>RAREBOT</h3>
+            <p>Every question has 25 right answers or more, and the points for each are <b>counted twice</b>, two different ways. A typing slip never lands on somebody else’s answer.</p>
+            <a class="more" href="https://rarebot.finnstergram.com/?from=site-made">Play RAREBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="globot">
+          <img src="/assets/games/globot.jpg" width="640" height="480" loading="lazy" alt="GLOBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">geography game</p>
+            <h3>GLOBOT</h3>
+            <p>We sent a program on <b>10,000 trips</b> across the world’s borders to check that every one is fair. It sent no postcards.</p>
+            <a class="more" href="https://globot.finnstergram.com/?from=site-made">Play GLOBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="whenbot">
+          <img src="/assets/games/whenbot.jpg" width="640" height="480" loading="lazy" alt="WHENBOT, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">daily history puzzle</p>
+            <h3>WHENBOT</h3>
+            <p>A date goes in only when <b>two sources agree</b> on the year. History has more arguments than you would think.</p>
+            <a class="more" href="https://whenbot.finnstergram.com/?from=site-made">Play WHENBOT →</a>
+          </div>
+        </article>
+        <article class="panel card" id="push">
+          <img src="/assets/games/push.jpg" width="640" height="480" loading="lazy" alt="DRUM PUSH, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">pushing puzzle</p>
+            <h3>DRUM PUSH</h3>
+            <p>The rooms are built <b>backwards</b>: we start with the drums in the right place and pull them out. That way every room can be solved. By somebody.</p>
+            <a class="more" href="https://push.finnstergram.com/?from=site-made">Play DRUM PUSH →</a>
+          </div>
+        </article>
+        <article class="panel card" id="run">
+          <img src="/assets/games/run.jpg" width="640" height="480" loading="lazy" alt="BOTRUN, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">racing game</p>
+            <h3>BOTRUN</h3>
+            <p>A checker drives the whole road to prove that traffic never blocks every lane at once. There is <b>always a gap</b>. Finding it is your job.</p>
+            <a class="more" href="https://run.finnstergram.com/?from=site-made">Play BOTRUN →</a>
+          </div>
+        </article>
+        <article class="panel card" id="botman">
+          <img src="/assets/games/botman.jpg" width="640" height="480" loading="lazy" alt="BOTMAN, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">maze game</p>
+            <h3>BOTMAN</h3>
+            <p>A flood of pretend water is poured into each maze. Any dot that stays <b>dry</b> is a dot you could never reach, and the maze is sent back.</p>
+            <a class="more" href="https://botman.finnstergram.com/?from=site-made">Play BOTMAN →</a>
+          </div>
+        </article>
+        <article class="panel card" id="finndots">
+          <img src="/assets/games/finndots.jpg" width="640" height="480" loading="lazy" alt="Finndots, the game card with Bot 2969" style="aspect-ratio:4/3">
+          <div class="card-body">
+            <p class="kicker">dots and squares</p>
+            <h3>Finndots</h3>
+            <p>An independent referee replays every line and every square. It has never agreed with the losing robot, and the robot <b>has asked</b>.</p>
+            <a class="more" href="https://finndots.finnstergram.com/?from=site-made">Play Finndots →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="qs">
+    <div class="wrap">
+      <h2 class="section-title" id="qs">Questions people ask</h2>
+      <details class="faq"><summary>Are the games really made with AI?</summary><p>Yes. The code is written with Claude Code, using Claude models from Anthropic. The ideas, the choices and the robots are ours, and the checks decide what goes out.</p></details>
+      <details class="faq"><summary>What are they built with?</summary><p>Plain web pages: one file for each game, drawn on a canvas, with no game engine and nothing to install. That is why they open quickly on an old phone.</p></details>
+      <details class="faq"><summary>Who draws the robots?</summary><p>The FinnBots collection came first, in 2023: 3,000 pixel robots. The games borrow them. <a href="/meet-the-robots/">Meet the robots</a>.</p></details>
+      <details class="faq"><summary>Can I write about this?</summary><p>Please do. Link to <a href="/">finnstergram.com</a> and use any game card on this page. Questions: <a href="mailto:games@finnstergram.com">games@finnstergram.com</a>.</p></details>
+      <p style="margin-top:28px"><a class="btn btn-amber" href="/games/">Play the games</a> <a class="btn btn-plain" href="/comic/">Read the comic</a> <a class="btn btn-plain" href="/follow/">Follow FinnBots</a></p>
+    </div>
+  </section>
+</main>
+
+<!-- fb:footer -->
+<footer class="site-foot"><div class="wrap">
+<div class="foot-brand"><a class="fb-mark" href="/" aria-label="FinnBots — home"><svg class="fb-bot" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="#2a2350" d="M2 2h12v1H2zM1 3h1v1H1zM14 3h1v1H14zM0 4h1v1H0zM15 4h1v1H15zM0 5h1v1H0zM15 5h1v1H15zM0 6h1v1H0zM15 6h1v1H15zM0 7h1v1H0zM15 7h1v1H15zM0 8h1v1H0zM15 8h1v1H15zM0 9h1v1H0zM15 9h1v1H15zM0 10h1v1H0zM15 10h1v1H15zM0 11h1v1H0zM15 11h1v1H15zM0 12h1v1H0zM15 12h1v1H15zM1 13h1v1H1zM14 13h1v1H14zM2 14h12v1H2z"/><path fill="#ff8fc8" d="M3 0h2v1H3zM11 0h2v1H11zM3 1h2v1H3zM11 1h2v1H11z"/><path fill="#8fd3f5" d="M2 3h12v1H2zM1 4h14v1H1zM1 5h14v1H1zM1 6h14v1H1zM1 7h14v1H1zM1 8h14v1H1zM1 9h14v1H1zM1 10h14v1H1zM1 11h14v1H1zM1 12h14v1H1zM2 13h12v1H2z"/><path fill="#5aa9d6" d="M1 4h3v1H1zM1 5h3v1H1zM1 6h3v1H1zM1 7h3v1H1zM1 8h3v1H1zM1 9h3v1H1zM1 10h3v1H1zM1 11h3v1H1zM1 12h3v1H1z"/><path fill="#fff" d="M3 5h4v1H3zM9 5h4v1H9zM3 6h4v1H3zM9 6h4v1H9zM3 7h4v1H3zM9 7h4v1H9z"/><path fill="#2a2350" d="M4 5h1v1H4zM11 5h1v1H11zM4 6h2v1H4zM10 6h2v1H10z"/><path fill="#fff" d="M4 10h8v1H4zM4 11h8v1H4z"/><path fill="#2a2350" d="M6 10h1v1H6zM8 10h1v1H8zM10 10h1v1H10zM6 11h1v1H6zM8 11h1v1H8zM10 11h1v1H10z"/></svg><span class="fb-word">FINN<i>BOTS</i></span></a>
+<p>Free robot games starring 3,000 Bots on Solana. Made by a dad and his daughter, just because they liked robots.</p></div>
+<nav class="foot-cols" aria-label="Footer">
+<div class="foot-col"><b>Play</b><ul>
+<li><a href="/games/">Games</a></li>
+<li><a href="/showcase/">Bots</a></li>
+<li><a href="/how-we-make-games/">How we make games</a></li>
+<li><a href="/roadmap/">Roadmap</a></li>
+</ul></div>
+<div class="foot-col"><b>Robots</b><ul>
+<li><a href="/meet-the-robots/">Meet the robots</a></li>
+<li><a href="/robot/">Make your own robot</a></li>
+<li><a href="/comic/">Robot comic</a></li>
+<li><a href="/follow/">Follow the robots</a></li>
+</ul></div>
+<div class="foot-col"><b>Grown-ups</b><ul>
+<li><a href="/parents/">For parents</a></li>
+<li><a href="/holders/">Holders</a></li>
+<li><a href="https://magiceden.io/marketplace/finnbot">Bots on Magic Eden</a></li>
+<li><a href="https://www.tensor.trade/trade/finnbot">Bots on Tensor</a></li>
+</ul></div>
+<div class="foot-col"><b>Follow</b><ul>
+<li><a href="https://x.com/FinnBots">X</a></li>
+<li><a href="https://discord.gg/fAHCyckqyn">Discord</a></li>
+<li><a href="https://www.tiktok.com/@finnbots_games">TikTok</a></li>
+<li><a href="https://www.youtube.com/@finnbots">YouTube</a></li>
+<li><a href="https://www.instagram.com/finnbots.games/">Instagram</a></li>
+<li><a href="https://bsky.app/profile/finnbots.bsky.social">Bluesky</a></li>
+<li><a href="https://t.me/finnbots_games">Telegram</a></li>
+<li><a href="https://finnbots.itch.io/">itch.io</a></li>
+</ul></div>
+<div class="foot-col"><b>Help</b><ul>
+<li><a href="/contact-us/#support">Help &amp; support</a></li>
+<li><a href="/contact-us/">Contact</a></li>
+<li><a href="/privacy/">Privacy</a></li>
+<li><a href="/terms/">Terms of play</a></li>
+</ul></div>
+</nav>
+<small>© 2026 FinnBots. All rights reserved. Visits are counted with Cloudflare Web Analytics: no tracking cookies, nothing that identifies you.</small>
+</div></footer>
+<!-- /fb:footer -->
+</body>
+</html>

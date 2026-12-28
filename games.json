@@ -16,6 +16,18 @@
  "share_kit": "https://finnstergram.com/share/",
  "games": [
   {
+   "name": "LAMPBOT",
+   "kind": "game",
+   "shelf": null,
+   "daily_puzzle": false,
+   "summary": "Daily light-up puzzle: place the lamps and light every square, with no two lamps seeing each other. Three new rooms every day.",
+   "how_to_play": "",
+   "added": "2026-12-28",
+   "page_url": "https://finnstergram.com/games/lampbot/",
+   "play_url": "https://lampbot.finnstergram.com/?from=site-ai",
+   "image": "https://finnstergram.com/assets/games/lampbot.jpg"
+  },
+  {
    "name": "BETWEENBOT",
    "kind": "secret word puzzle",
    "shelf": "words",

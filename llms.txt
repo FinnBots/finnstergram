@@ -40,6 +40,7 @@
 
 ## Every game
 
+- [LAMPBOT](https://finnstergram.com/games/lampbot/): a free game. Daily light-up puzzle: place the lamps and light every square, with no two lamps seeing each other. Three new rooms every day. Play: https://lampbot.finnstergram.com/
 - [BETWEENBOT](https://finnstergram.com/games/betweenbot/): a free secret word puzzle. Find the word hiding between two others Play: https://betweenbot.finnstergram.com/
 - [WHENBOT](https://finnstergram.com/games/whenbot/): a free history puzzle. Put six things in order, oldest first Play: https://whenbot.finnstergram.com/
 - [GOLFBOT](https://finnstergram.com/games/golfbot/): a free mini golf game. Three holes a day in the fewest putts Play: https://golfbot.finnstergram.com/
@@ -99,4 +100,5 @@
 - [Hide and seek](https://finnstergram.com/comic/): a four-panel comic with Bot 2969 and Glitch, free to share.
 - [Make your own robot](https://finnstergram.com/robot/): a free pixel robot maker. Pick the parts, name it, save the picture.
 - [Robot names](https://finnstergram.com/robot-names/): funny, cute and evil robot names, and names for a robot vacuum or lawnmower, each with a reason. Free name picker.
+- [How we make our games](https://finnstergram.com/how-we-make-games/): how free browser games are made with AI, and one true checking story for each game.
 - [Privacy](https://finnstergram.com/privacy/) · [Terms of play](https://finnstergram.com/terms/)
