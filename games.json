@@ -16,6 +16,18 @@
  "share_kit": "https://finnstergram.com/share/",
  "games": [
   {
+   "name": "WHOBOT",
+   "kind": "game",
+   "shelf": null,
+   "daily_puzzle": false,
+   "summary": "Daily logic puzzle: read the clues and work out which Bots are good and which are Rogues. Three new cases every day.",
+   "how_to_play": "",
+   "added": "2026-12-28",
+   "page_url": "https://finnstergram.com/games/whobot/",
+   "play_url": "https://whobot.finnstergram.com/?from=site-ai",
+   "image": "https://finnstergram.com/assets/games/whobot.jpg"
+  },
+  {
    "name": "LAMPBOT",
    "kind": "game",
    "shelf": null,

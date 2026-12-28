@@ -40,6 +40,7 @@
 
 ## Every game
 
+- [WHOBOT](https://finnstergram.com/games/whobot/): a free game. Daily logic puzzle: read the clues and work out which Bots are good and which are Rogues. Three new cases every day. Play: https://whobot.finnstergram.com/
 - [LAMPBOT](https://finnstergram.com/games/lampbot/): a free game. Daily light-up puzzle: place the lamps and light every square, with no two lamps seeing each other. Three new rooms every day. Play: https://lampbot.finnstergram.com/
 - [BETWEENBOT](https://finnstergram.com/games/betweenbot/): a free secret word puzzle. Find the word hiding between two others Play: https://betweenbot.finnstergram.com/
 - [WHENBOT](https://finnstergram.com/games/whenbot/): a free history puzzle. Put six things in order, oldest first Play: https://whenbot.finnstergram.com/
