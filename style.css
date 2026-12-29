@@ -888,3 +888,4 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 
 /* tall scripts need air above the heading (28 Dec 2026) */
 .page-head h1:is(:lang(hi), :lang(ko), :lang(ja), :lang(ar), :lang(zh)) { line-height: 1.35; }
+.page-head h1:is(:lang(ja), :lang(ko), :lang(zh)) { font-size: clamp(32px, 8.4vw, 76px); word-break: auto-phrase; line-break: strict; }
