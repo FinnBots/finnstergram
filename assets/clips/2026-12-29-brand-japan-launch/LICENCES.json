@@ -1,0 +1,26 @@
+{
+ "note": "Robot story in Japanese: words on the screen, no voice. Cleared for public use.",
+ "assets": [
+  {
+   "what": "music",
+   "source": "Our own robot tune, written note by note by tools/voiceless.py",
+   "licence": "FinnBots own work",
+   "commercial": true,
+   "checked": "our repo"
+  },
+  {
+   "what": "pictures",
+   "source": "Drawn by tools/make-story.py from our own Bots, cast and covers",
+   "licence": "FinnBots own work",
+   "commercial": true,
+   "checked": "our repo"
+  },
+  {
+   "what": "font",
+   "source": "M PLUS Rounded 1c (Google Fonts) and Plus Jakarta Sans (site font)",
+   "licence": "SIL Open Font License 1.1",
+   "commercial": true,
+   "checked": "fonts.google.com/specimen/M+PLUS+Rounded+1c"
+  }
+ ]
+}
