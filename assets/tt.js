@@ -46,7 +46,7 @@
     ['2027-01-03T15:00', 'smash'], ['2027-01-03T19:00', 'codebot'], ['2027-01-03T22:00', 'botbert'],
     ['2027-01-04T15:00', 'connectbot'], ['2027-01-04T19:00', 'linkbot'], ['2027-01-04T22:00', 'spark'],
     ['2027-01-05T15:00', 'shakebot'], ['2027-01-05T19:00', 'rivetbot'], ['2027-01-05T22:00', 'dig'],
-    ['2027-01-06T15:00', 'whenbot'], ['2027-01-06T19:00', 'burrobot'], ['2027-01-06T22:00', 'tonbot'], ['2027-01-07T15:00', 'groupbot']
+    ['2027-01-06T15:00', 'whenbot'], ['2027-01-06T19:00', 'burrobot'], ['2027-01-06T22:00', 'tonbot'], ['2027-01-07T15:00', 'groupbot'], ['2027-01-07T19:00', 'whobot'], ['2027-01-07T22:00', 'lampbot'], ['2027-01-08T15:00', 'chainbot']
   ];
   var today = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16);   // Gulf time, like the post times
   var pick = CLIPS[0][1];
