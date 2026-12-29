@@ -39,6 +39,7 @@
 - [Free robot games online](https://finnstergram.com/robot-games/): Free robot games to play in your browser: mazes, shooters, puzzles, mini golf and a robot you build yourself. They work on a phone, tablet or laptop, with no download, no sign-up and no ads.
 - [Word chain game](https://finnstergram.com/word-chain-game/): Every word joins the one above it: book, worm, hole. Three new word chains every day, free in your browser, with no download, no sign-up and no ads.
 - [Light up puzzle](https://finnstergram.com/light-up-puzzle/): Place the lamps so that every square is lit and no two lamps see each other. Three new rooms every day, free in your browser, with no download, no sign-up and no ads.
+- [Connect the dots without crossing lines](https://finnstergram.com/connect-the-dots-without-crossing-lines/): Join every pair of matching dots with a line. No line may cross another, and every square must be used. Five new boards every day, free in your browser, with twelve more to print.
 - [Who is good and who is a Rogue?](https://finnstergram.com/whodunnit-logic-puzzle/): Read the clues, work out who is good and who is not. Three new cases every day, free in your browser, with no download, no sign-up and no ads.
 - [Nonograms online](https://finnstergram.com/nonogram-online/): Use the numbers to work out which squares are filled, and a robot picture appears. New nonograms every day, free in your browser, with no download, no sign-up and no ads.
 - [Sort puzzle](https://finnstergram.com/sort-puzzle-online/): Tidy the muddled trays until each one holds a single kind of robot part. New boards every day, free in your browser, with no download, no sign-up and no ads.
@@ -47,7 +48,7 @@
 - [Sliding block puzzle](https://finnstergram.com/sliding-block-puzzle/): The yard is full of robot buses and your car is at the back. Slide them out of the way and drive out. New jams every day, free in your browser, with no download, no sign-up and no ads.
 - [Code breaking game](https://finnstergram.com/code-breaking-game/): Five vaults, five secret rows of coloured bolts, and a robot that only answers in pins. New codes every day, free in your browser, with no download, no sign-up and no ads.
 - [Box pushing puzzle](https://finnstergram.com/box-pushing-puzzle/): Push every drum onto a glowing plate. You can push but never pull. 24 bays to clear, free in your browser, with no download, no sign-up and no ads.
-- [Free printable puzzles](https://finnstergram.com/printable-puzzles/): Robot puzzles to print on A4: picture logic, light up and colour by number. Free, with answers, and no sign-up. The paper versions never run out of battery.
+- [Free printable puzzles](https://finnstergram.com/printable-puzzles/): Robot puzzles to print on A4: picture logic, light up, connect the dots and colour by number. Free, with answers, and no sign-up. The paper versions never run out of battery.
 
 ## Every game
 
