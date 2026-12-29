@@ -1,0 +1,26 @@
+{
+ "note": "BRAND clip, drawn, voiced by Bot 2969 in Kokoro af_heart. Cleared for public use.",
+ "assets": [
+  {
+   "what": "voice",
+   "source": "Kokoro-82M voice af_heart (hexgrad), robot effect 'medium' by ffmpeg (tools/robot-fx.txt)",
+   "licence": "Apache-2.0",
+   "commercial": true,
+   "checked": "huggingface.co/hexgrad/Kokoro-82M model card licence field, 23 Nov 2026"
+  },
+  {
+   "what": "footage",
+   "source": "Drawn for this clip (comms/video/tools/story-golf.py) from our own Bot 2969 and our own enemy cast (website/site/assets/cast)",
+   "licence": "FinnBots own work",
+   "commercial": true,
+   "checked": "our own repos"
+  },
+  {
+   "what": "font",
+   "source": "Plus Jakarta Sans (site font)",
+   "licence": "SIL Open Font License 1.1",
+   "commercial": true,
+   "checked": "fonts.google.com/specimen/Plus+Jakarta+Sans/license"
+  }
+ ]
+}

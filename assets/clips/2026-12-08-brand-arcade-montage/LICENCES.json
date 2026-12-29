@@ -1,0 +1,26 @@
+{
+ "note": "BRAND clip: the arcade montage (HOPBOT, RIVETBOT, Bot Jumper, BotFord, HOVERBOT, BOTRUN, GLOBOT), voiced by Bot 2969 in Kokoro af_heart. Cleared for public use.",
+ "assets": [
+  {
+   "what": "voice",
+   "source": "Kokoro-82M voice af_heart (hexgrad), robot effect 'medium' by ffmpeg (tools/robot-fx.txt)",
+   "licence": "Apache-2.0",
+   "commercial": true,
+   "checked": "huggingface.co/hexgrad/Kokoro-82M model card licence field, 23 Nov 2026"
+  },
+  {
+   "what": "footage",
+   "source": "seven FinnBots deploy builds, our own games (local copies); the Bot 2969 title card is our own hero art",
+   "licence": "FinnBots own work",
+   "commercial": true,
+   "checked": "our repo deploy/sumbot-deploy"
+  },
+  {
+   "what": "font",
+   "source": "Plus Jakarta Sans (site font)",
+   "licence": "SIL Open Font License 1.1",
+   "commercial": true,
+   "checked": "fonts.google.com/specimen/Plus+Jakarta+Sans/license"
+  }
+ ]
+}
