@@ -588,7 +588,7 @@
     var btn = $('[data-remind-btn]', box), note = $('[data-remind-note]', box), busy = false;
     var paint = function (on) { btn.textContent = on ? '\u{1F515} Stop the daily reminder' : '\u{1F514} Remind me each day';
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-      note.textContent = on ? 'On: one reminder a day at about this time.' : 'One calm reminder a day when the new game is ready. No sign-up.'; };
+      note.textContent = on ? 'On: one reminder a day at about this time.' : ''; };
     FBRemind.isOn().then(function (on) { paint(on); box.hidden = false; });
     btn.addEventListener('click', function () {
       if (busy) return; busy = true;
