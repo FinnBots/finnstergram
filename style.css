@@ -942,3 +942,14 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
   .doors { gap: var(--s4); } .door-art { height: 104px; } .door { padding-bottom: var(--s3); }
   .door > b { font-size: 21px; padding: var(--s3) var(--s3) 2px; } .door > b + span { font-size: 14.5px; padding: 0 var(--s3); }
 }
+
+/* /games/ on a phone (SITE-LOOK.md, 2 Jan): the cover already says the name, so a card is the cover and Play, three across (13,894px -> about half) */
+@media (max-width: 560px) {
+  .games-sec .games-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
+  .games-sec .game-body { display: none; }
+  .games-sec .game-open { flex: 0 0 auto; }
+  .games-sec .game-quick { align-self: stretch; justify-content: center; text-align: center; margin: 6px; padding: 0 4px; }
+}
+.fold > summary { cursor: pointer; font-weight: 700; color: var(--link); min-height: 44px; align-content: center; }
+.fold > summary .shelf-title { display: inline; font-size: clamp(26px, 3vw, 32px); }
+.fold[open] > summary { margin-bottom: var(--s4); }
