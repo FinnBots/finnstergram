@@ -953,3 +953,9 @@ details.faq p { margin: 8px 0 0; color: var(--ink); line-height: 1.6; }
 .fold > summary { cursor: pointer; font-weight: 700; color: var(--link); min-height: 44px; align-content: center; }
 .fold > summary .shelf-title { display: inline; font-size: clamp(26px, 3vw, 32px); }
 .fold[open] > summary { margin-bottom: var(--s4); }
+
+/* tablet footer (2 Jan): five columns beside the brand broke "Grown-ups" and wrapped one word a line */
+@media (min-width: 561px) and (max-width: 1040px) {
+  .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
+  .site-foot nav.foot-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
